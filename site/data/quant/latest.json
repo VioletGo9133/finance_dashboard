@@ -1,7 +1,7 @@
 {
   "schema_version": "1.6",
-  "as_of": "2026-12-03",
-  "generated_at_utc": "2026-12-03T21:43:44.921959+00:00",
+  "as_of": "2026-12-04",
+  "generated_at_utc": "2026-12-04T11:12:27.140456+00:00",
   "universe": [
     "TSM",
     "AVGO",
@@ -49,8 +49,8 @@
     "cache_as_of": "2026-11-23"
   },
   "source_snapshot": {
-    "fingerprint": "fd4b334e483a3d0bb8035ba715c702260af51bc5d1bb060f7e20d1164bb8cf49",
-    "as_of": "2026-12-03",
+    "fingerprint": "ffad041dc085338c9c28a71a327ce8a6c0e1d4084f544141cc382a459e6aa2f9",
+    "as_of": "2026-12-04",
     "price_date": "2026-12-03",
     "model_version": "v3.2-40-multihop-proxy",
     "score_definition": "Official six-factor Alpha if complete; otherwise provisional six-factor score normalized by available weights. NOT Quant investability percentile."
@@ -64,7 +64,7 @@
       "coverage": 0.35,
       "monitor_score": 12.82,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "AVGO": {
       "alpha": null,
@@ -74,7 +74,7 @@
       "coverage": 0.6,
       "monitor_score": 53.84,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "ANET": {
       "alpha": null,
@@ -84,7 +84,7 @@
       "coverage": 0.9,
       "monitor_score": 83.59,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "COHR": {
       "alpha": null,
@@ -94,7 +94,7 @@
       "coverage": 0.35,
       "monitor_score": 100.0,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "LITE": {
       "alpha": null,
@@ -104,7 +104,7 @@
       "coverage": 0.35,
       "monitor_score": 70.26,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "FN": {
       "alpha": null,
@@ -114,7 +114,7 @@
       "coverage": 0.9,
       "monitor_score": 81.02,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "GLW": {
       "alpha": null,
@@ -124,7 +124,7 @@
       "coverage": 0.6,
       "monitor_score": 55.9,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "CLS": {
       "alpha": null,
@@ -134,7 +134,7 @@
       "coverage": 0.6,
       "monitor_score": 47.18,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "MU": {
       "alpha": null,
@@ -144,7 +144,7 @@
       "coverage": 0.35,
       "monitor_score": 57.44,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "VRT": {
       "alpha": null,
@@ -154,7 +154,7 @@
       "coverage": 0.05,
       "monitor_score": 53.33,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "APH": {
       "alpha": null,
@@ -164,7 +164,7 @@
       "coverage": 0.05,
       "monitor_score": 42.05,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "STM": {
       "alpha": null,
@@ -174,7 +174,7 @@
       "coverage": 0.9,
       "monitor_score": 29.23,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "AMD": {
       "alpha": null,
@@ -184,7 +184,7 @@
       "coverage": 0.6,
       "monitor_score": 63.59,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "MRVL": {
       "alpha": null,
@@ -194,7 +194,7 @@
       "coverage": 0.6,
       "monitor_score": 76.92,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "CRUS": {
       "alpha": null,
@@ -204,7 +204,7 @@
       "coverage": 0.9,
       "monitor_score": 10.77,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "QCOM": {
       "alpha": null,
@@ -214,7 +214,7 @@
       "coverage": 0.6,
       "monitor_score": 14.36,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "SWKS": {
       "alpha": null,
@@ -224,7 +224,7 @@
       "coverage": 0.9,
       "monitor_score": 5.64,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "UCTT": {
       "alpha": null,
@@ -234,7 +234,7 @@
       "coverage": 0.35,
       "monitor_score": 26.66,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "ON": {
       "alpha": null,
@@ -244,7 +244,7 @@
       "coverage": 0.05,
       "monitor_score": 42.57,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "NXPI": {
       "alpha": null,
@@ -254,7 +254,7 @@
       "coverage": 0.05,
       "monitor_score": 68.2,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "MPWR": {
       "alpha": null,
@@ -264,17 +264,17 @@
       "coverage": 0.05,
       "monitor_score": 85.64,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "MCHP": {
       "alpha": null,
       "provisional_alpha": null,
-      "close": 66.835,
+      "close": 66.84,
       "previous_close": 61.83,
       "coverage": 0.05,
       "monitor_score": 19.49,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "AMAT": {
       "alpha": null,
@@ -284,7 +284,7 @@
       "coverage": 0.35,
       "monitor_score": 13.34,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "LRCX": {
       "alpha": null,
@@ -294,7 +294,7 @@
       "coverage": 0.35,
       "monitor_score": 27.18,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "KLAC": {
       "alpha": null,
@@ -304,7 +304,7 @@
       "coverage": 0.35,
       "monitor_score": 53.84,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "ASML": {
       "alpha": null,
@@ -314,7 +314,7 @@
       "coverage": 0.35,
       "monitor_score": 6.15,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "ONTO": {
       "alpha": null,
@@ -324,7 +324,7 @@
       "coverage": 0.35,
       "monitor_score": 71.79,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "ACLS": {
       "alpha": null,
@@ -334,7 +334,7 @@
       "coverage": 0.05,
       "monitor_score": 69.75,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "ENTG": {
       "alpha": null,
@@ -344,7 +344,7 @@
       "coverage": 0.05,
       "monitor_score": 95.9,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "MKSI": {
       "alpha": null,
@@ -354,7 +354,7 @@
       "coverage": 0.05,
       "monitor_score": 83.08,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "FORM": {
       "alpha": null,
@@ -364,7 +364,7 @@
       "coverage": 0.05,
       "monitor_score": 67.69,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "DELL": {
       "alpha": null,
@@ -374,7 +374,7 @@
       "coverage": 0.05,
       "monitor_score": 78.46,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "HPE": {
       "alpha": null,
@@ -384,7 +384,7 @@
       "coverage": 0.05,
       "monitor_score": 35.9,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "SMCI": {
       "alpha": null,
@@ -394,7 +394,7 @@
       "coverage": 0.05,
       "monitor_score": 9.74,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "ETN": {
       "alpha": null,
@@ -404,7 +404,7 @@
       "coverage": 0.05,
       "monitor_score": 30.25,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "HUBB": {
       "alpha": null,
@@ -414,7 +414,7 @@
       "coverage": 0.05,
       "monitor_score": 28.72,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "POWL": {
       "alpha": null,
@@ -424,7 +424,7 @@
       "coverage": 0.05,
       "monitor_score": 83.08,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "GEV": {
       "alpha": null,
@@ -434,7 +434,7 @@
       "coverage": 0.05,
       "monitor_score": 44.62,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "CEG": {
       "alpha": null,
@@ -444,7 +444,7 @@
       "coverage": 0.6,
       "monitor_score": 46.16,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     },
     "VST": {
       "alpha": null,
@@ -454,12 +454,12 @@
       "coverage": 0.6,
       "monitor_score": 53.85,
       "price_date": "2026-12-03",
-      "as_of": "2026-12-03"
+      "as_of": "2026-12-04"
     }
   },
   "autonomous_universe": {
     "mode": "FORWARD_ONLY_ESTIMATED_RESEARCH",
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "universe_count": 40,
     "candidates": [
       {
@@ -477,34 +477,34 @@
         "factor_provenance": {
           "supply_alpha": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 1.0,
         "estimated_factor_weight": 0.0,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": true,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 1
       },
       {
@@ -522,34 +522,34 @@
         "factor_provenance": {
           "supply_alpha": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 1.0,
         "estimated_factor_weight": 0.0,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": true,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 2
       },
       {
@@ -567,34 +567,34 @@
         "factor_provenance": {
           "supply_alpha": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 1.0,
         "estimated_factor_weight": 0.0,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": true,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 3
       },
       {
@@ -612,34 +612,34 @@
         "factor_provenance": {
           "supply_alpha": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 1.0,
         "estimated_factor_weight": 0.0,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": true,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 4
       },
       {
@@ -659,35 +659,35 @@
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "GLOBAL_MEDIAN",
             "peer_count": 13,
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-04",
             "not_verified_fundamental": true
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 0.7,
         "estimated_factor_weight": 0.3,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": false,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 5
       },
       {
@@ -705,34 +705,34 @@
         "factor_provenance": {
           "supply_alpha": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 1.0,
         "estimated_factor_weight": 0.0,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": true,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 6
       },
       {
@@ -752,35 +752,35 @@
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "SECTOR_MEDIAN",
             "peer_count": 7,
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-04",
             "not_verified_fundamental": true
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 0.7,
         "estimated_factor_weight": 0.3,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": false,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 7
       },
       {
@@ -800,35 +800,35 @@
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "GLOBAL_MEDIAN",
             "peer_count": 13,
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-04",
             "not_verified_fundamental": true
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 0.7,
         "estimated_factor_weight": 0.3,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": false,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 8
       },
       {
@@ -846,34 +846,34 @@
         "factor_provenance": {
           "supply_alpha": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 1.0,
         "estimated_factor_weight": 0.0,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": true,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 9
       },
       {
@@ -893,35 +893,35 @@
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "GLOBAL_MEDIAN",
             "peer_count": 13,
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-04",
             "not_verified_fundamental": true
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 0.7,
         "estimated_factor_weight": 0.3,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": false,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 10
       },
       {
@@ -941,35 +941,35 @@
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "GLOBAL_MEDIAN",
             "peer_count": 13,
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-04",
             "not_verified_fundamental": true
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 0.7,
         "estimated_factor_weight": 0.3,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": false,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 11
       },
       {
@@ -987,34 +987,34 @@
         "factor_provenance": {
           "supply_alpha": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 1.0,
         "estimated_factor_weight": 0.0,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": true,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 12
       },
       {
@@ -1032,34 +1032,34 @@
         "factor_provenance": {
           "supply_alpha": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 1.0,
         "estimated_factor_weight": 0.0,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": true,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 13
       },
       {
@@ -1079,35 +1079,35 @@
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "SECTOR_MEDIAN",
             "peer_count": 3,
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-04",
             "not_verified_fundamental": true
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 0.7,
         "estimated_factor_weight": 0.3,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": false,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 14
       },
       {
@@ -1125,34 +1125,34 @@
         "factor_provenance": {
           "supply_alpha": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 1.0,
         "estimated_factor_weight": 0.0,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": true,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 15
       },
       {
@@ -1172,35 +1172,35 @@
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "SECTOR_MEDIAN",
             "peer_count": 3,
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-04",
             "not_verified_fundamental": true
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 0.7,
         "estimated_factor_weight": 0.3,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": false,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 16
       },
       {
@@ -1220,35 +1220,35 @@
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "SECTOR_MEDIAN",
             "peer_count": 7,
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-04",
             "not_verified_fundamental": true
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 0.7,
         "estimated_factor_weight": 0.3,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": false,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 17
       },
       {
@@ -1268,35 +1268,35 @@
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "GLOBAL_MEDIAN",
             "peer_count": 13,
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-04",
             "not_verified_fundamental": true
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 0.7,
         "estimated_factor_weight": 0.3,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": false,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 18
       },
       {
@@ -1316,35 +1316,35 @@
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "GLOBAL_MEDIAN",
             "peer_count": 13,
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-04",
             "not_verified_fundamental": true
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 0.7,
         "estimated_factor_weight": 0.3,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": false,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 19
       },
       {
@@ -1364,35 +1364,35 @@
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "SECTOR_MEDIAN",
             "peer_count": 3,
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-04",
             "not_verified_fundamental": true
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 0.7,
         "estimated_factor_weight": 0.3,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": false,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 20
       },
       {
@@ -1412,35 +1412,35 @@
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "GLOBAL_MEDIAN",
             "peer_count": 13,
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-04",
             "not_verified_fundamental": true
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 0.7,
         "estimated_factor_weight": 0.3,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": false,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 21
       },
       {
@@ -1460,35 +1460,35 @@
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "GLOBAL_MEDIAN",
             "peer_count": 13,
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-04",
             "not_verified_fundamental": true
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 0.7,
         "estimated_factor_weight": 0.3,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": false,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 22
       },
       {
@@ -1508,35 +1508,35 @@
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "SECTOR_MEDIAN",
             "peer_count": 7,
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-04",
             "not_verified_fundamental": true
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 0.7,
         "estimated_factor_weight": 0.3,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": false,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 23
       },
       {
@@ -1556,35 +1556,35 @@
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "GLOBAL_MEDIAN",
             "peer_count": 13,
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-04",
             "not_verified_fundamental": true
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 0.7,
         "estimated_factor_weight": 0.3,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": false,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 24
       },
       {
@@ -1602,40 +1602,40 @@
         "factor_provenance": {
           "supply_alpha": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "SECTOR_MEDIAN",
             "peer_count": 11,
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-04",
             "not_verified_fundamental": true
           },
           "size": {
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "SECTOR_MEDIAN",
             "peer_count": 11,
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-04",
             "not_verified_fundamental": true
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 0.8,
         "estimated_factor_weight": 0.2,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": true,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 25
       },
       {
@@ -1655,35 +1655,35 @@
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "GLOBAL_MEDIAN",
             "peer_count": 13,
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-04",
             "not_verified_fundamental": true
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 0.7,
         "estimated_factor_weight": 0.3,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": false,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 26
       },
       {
@@ -1703,44 +1703,44 @@
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "SECTOR_MEDIAN",
             "peer_count": 7,
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-04",
             "not_verified_fundamental": true
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "SECTOR_MEDIAN",
             "peer_count": 12,
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-04",
             "not_verified_fundamental": true
           },
           "value": {
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "SECTOR_MEDIAN",
             "peer_count": 11,
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-04",
             "not_verified_fundamental": true
           },
           "size": {
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "SECTOR_MEDIAN",
             "peer_count": 11,
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-04",
             "not_verified_fundamental": true
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 0.3,
         "estimated_factor_weight": 0.7,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": false,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 27
       },
       {
@@ -1760,35 +1760,35 @@
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "GLOBAL_MEDIAN",
             "peer_count": 13,
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-04",
             "not_verified_fundamental": true
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 0.7,
         "estimated_factor_weight": 0.3,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": false,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 28
       },
       {
@@ -1808,35 +1808,35 @@
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "GLOBAL_MEDIAN",
             "peer_count": 13,
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-04",
             "not_verified_fundamental": true
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 0.7,
         "estimated_factor_weight": 0.3,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": false,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 29
       },
       {
@@ -1856,44 +1856,44 @@
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "GLOBAL_MEDIAN",
             "peer_count": 13,
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-04",
             "not_verified_fundamental": true
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "SECTOR_MEDIAN",
             "peer_count": 9,
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-04",
             "not_verified_fundamental": true
           },
           "value": {
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "SECTOR_MEDIAN",
             "peer_count": 9,
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-04",
             "not_verified_fundamental": true
           },
           "size": {
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "SECTOR_MEDIAN",
             "peer_count": 9,
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-04",
             "not_verified_fundamental": true
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 0.3,
         "estimated_factor_weight": 0.7,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": false,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 30
       },
       {
@@ -1913,35 +1913,35 @@
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "GLOBAL_MEDIAN",
             "peer_count": 13,
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-04",
             "not_verified_fundamental": true
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 0.7,
         "estimated_factor_weight": 0.3,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": false,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 31
       },
       {
@@ -1961,35 +1961,35 @@
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "GLOBAL_MEDIAN",
             "peer_count": 13,
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-04",
             "not_verified_fundamental": true
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 0.7,
         "estimated_factor_weight": 0.3,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": false,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 32
       },
       {
@@ -2009,35 +2009,35 @@
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "SECTOR_MEDIAN",
             "peer_count": 7,
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-04",
             "not_verified_fundamental": true
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 0.7,
         "estimated_factor_weight": 0.3,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": false,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 33
       },
       {
@@ -2057,35 +2057,35 @@
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "SECTOR_MEDIAN",
             "peer_count": 7,
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-04",
             "not_verified_fundamental": true
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 0.7,
         "estimated_factor_weight": 0.3,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": false,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 34
       },
       {
@@ -2105,35 +2105,35 @@
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "GLOBAL_MEDIAN",
             "peer_count": 13,
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-04",
             "not_verified_fundamental": true
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 0.7,
         "estimated_factor_weight": 0.3,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": false,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 35
       },
       {
@@ -2153,35 +2153,35 @@
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "GLOBAL_MEDIAN",
             "peer_count": 13,
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-04",
             "not_verified_fundamental": true
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 0.7,
         "estimated_factor_weight": 0.3,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": false,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 36
       },
       {
@@ -2201,35 +2201,35 @@
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "GLOBAL_MEDIAN",
             "peer_count": 13,
-            "as_of": "2026-12-03",
+            "as_of": "2026-12-04",
             "not_verified_fundamental": true
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 0.7,
         "estimated_factor_weight": 0.3,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": false,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 37
       },
       {
@@ -2247,34 +2247,34 @@
         "factor_provenance": {
           "supply_alpha": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 1.0,
         "estimated_factor_weight": 0.0,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": true,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 38
       },
       {
@@ -2292,34 +2292,34 @@
         "factor_provenance": {
           "supply_alpha": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 1.0,
         "estimated_factor_weight": 0.0,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": true,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 39
       },
       {
@@ -2337,34 +2337,34 @@
         "factor_provenance": {
           "supply_alpha": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "monitor": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "growth": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "value": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "size": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           },
           "risk": {
             "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-03"
+            "as_of": "2026-12-04"
           }
         },
         "observed_factor_coverage": 1.0,
         "estimated_factor_weight": 0.0,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": true,
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "candidate_rank": 40
       }
     ],
@@ -2382,8 +2382,8 @@
       "requested_start": "2025-12-03",
       "strategy_id": "M7-FORTY-EQUALWEIGHT-v1",
       "metrics": {
-        "total_return": 0.494076,
-        "cagr_annualized": 0.496468,
+        "total_return": 0.494078,
+        "cagr_annualized": 0.49647,
         "annualized_volatility": 0.514346,
         "sharpe_rf0": 1.042,
         "sortino_rf0": 1.459,
@@ -2392,7 +2392,7 @@
         "days": 251,
         "turnover_one_way": 1.15918,
         "total_transaction_cost_bps": 23.1836,
-        "ending_nav": 1.494076
+        "ending_nav": 1.494078
       },
       "benchmarks": {
         "QQQ": {
@@ -2451,7 +2451,7 @@
       "requested_start": "2025-12-03",
       "strategy_id": "M7-FORTY-EQUALWEIGHT-VIX-v1",
       "metrics": {
-        "total_return": 0.186184,
+        "total_return": 0.186185,
         "cagr_annualized": 0.186992,
         "annualized_volatility": 0.218167,
         "sharpe_rf0": 0.894,
@@ -2461,7 +2461,7 @@
         "days": 251,
         "turnover_one_way": 8.51995,
         "total_transaction_cost_bps": 170.399,
-        "ending_nav": 1.186184
+        "ending_nav": 1.186185
       },
       "benchmarks": {
         "QQQ": {
@@ -2520,8 +2520,8 @@
       "requested_start": "2023-12-04",
       "strategy_id": "M7-FORTY-EQUALWEIGHT-v1",
       "metrics": {
-        "total_return": 2.363366,
-        "cagr_annualized": 0.5015,
+        "total_return": 2.363372,
+        "cagr_annualized": 0.501501,
         "annualized_volatility": 0.429303,
         "sharpe_rf0": 1.163,
         "sortino_rf0": 1.655,
@@ -2530,7 +2530,7 @@
         "days": 752,
         "turnover_one_way": 2.12611,
         "total_transaction_cost_bps": 42.5221,
-        "ending_nav": 3.363366
+        "ending_nav": 3.363372
       },
       "benchmarks": {
         "QQQ": {
@@ -2589,7 +2589,7 @@
       "requested_start": "2023-12-04",
       "strategy_id": "M7-FORTY-EQUALWEIGHT-VIX-v1",
       "metrics": {
-        "total_return": 0.701695,
+        "total_return": 0.701696,
         "cagr_annualized": 0.195006,
         "annualized_volatility": 0.202431,
         "sharpe_rf0": 0.979,
@@ -2599,7 +2599,7 @@
         "days": 752,
         "turnover_one_way": 21.05319,
         "total_transaction_cost_bps": 421.0638,
-        "ending_nav": 1.701695
+        "ending_nav": 1.701696
       },
       "benchmarks": {
         "QQQ": {
@@ -2658,8 +2658,8 @@
       "requested_start": "2021-12-03",
       "strategy_id": "M7-FORTY-EQUALWEIGHT-v1",
       "metrics": {
-        "total_return": 3.22091,
-        "cagr_annualized": 0.33561,
+        "total_return": 3.220918,
+        "cagr_annualized": 0.335611,
         "annualized_volatility": 0.393734,
         "sharpe_rf0": 0.933,
         "sortino_rf0": 1.342,
@@ -2668,7 +2668,7 @@
         "days": 1254,
         "turnover_one_way": 2.93173,
         "total_transaction_cost_bps": 58.6346,
-        "ending_nav": 4.22091
+        "ending_nav": 4.220918
       },
       "benchmarks": {
         "QQQ": {
@@ -2727,7 +2727,7 @@
       "requested_start": "2021-12-03",
       "strategy_id": "M7-FORTY-EQUALWEIGHT-VIX-v1",
       "metrics": {
-        "total_return": 1.015562,
+        "total_return": 1.015563,
         "cagr_annualized": 0.151252,
         "annualized_volatility": 0.207641,
         "sharpe_rf0": 0.781,
@@ -2737,7 +2737,7 @@
         "days": 1254,
         "turnover_one_way": 35.44746,
         "total_transaction_cost_bps": 708.9493,
-        "ending_nav": 2.015562
+        "ending_nav": 2.015563
       },
       "benchmarks": {
         "QQQ": {
@@ -2798,8 +2798,8 @@
       "end_date": "2026-12-03",
       "requested_start": "2025-12-03",
       "metrics": {
-        "total_return": 0.361312,
-        "cagr_annualized": 0.362986,
+        "total_return": 0.361313,
+        "cagr_annualized": 0.362987,
         "annualized_volatility": 0.537027,
         "sharpe_rf0": 0.846,
         "sortino_rf0": 1.175,
@@ -2808,7 +2808,7 @@
         "days": 251,
         "turnover_one_way": 5.59084,
         "total_transaction_cost_bps": 111.8169,
-        "ending_nav": 1.361312
+        "ending_nav": 1.361313
       },
       "benchmarks": {
         "QQQ": {
@@ -2871,7 +2871,7 @@
       "requested_start": "2025-12-03",
       "metrics": {
         "total_return": 0.170045,
-        "cagr_annualized": 0.170777,
+        "cagr_annualized": 0.170778,
         "annualized_volatility": 0.217927,
         "sharpe_rf0": 0.832,
         "sortino_rf0": 1.227,
@@ -2942,7 +2942,7 @@
       "end_date": "2026-12-03",
       "requested_start": "2023-12-04",
       "metrics": {
-        "total_return": 2.491134,
+        "total_return": 2.491137,
         "cagr_annualized": 0.520378,
         "annualized_volatility": 0.443847,
         "sharpe_rf0": 1.167,
@@ -2952,7 +2952,7 @@
         "days": 752,
         "turnover_one_way": 15.21245,
         "total_transaction_cost_bps": 304.2491,
-        "ending_nav": 3.491134
+        "ending_nav": 3.491137
       },
       "benchmarks": {
         "QQQ": {
@@ -3086,7 +3086,7 @@
       "end_date": "2026-12-03",
       "requested_start": "2021-12-03",
       "metrics": {
-        "total_return": 2.78847,
+        "total_return": 2.788473,
         "cagr_annualized": 0.306912,
         "annualized_volatility": 0.400508,
         "sharpe_rf0": 0.869,
@@ -3096,7 +3096,7 @@
         "days": 1254,
         "turnover_one_way": 26.05376,
         "total_transaction_cost_bps": 521.0751,
-        "ending_nav": 3.78847
+        "ending_nav": 3.788473
       },
       "benchmarks": {
         "QQQ": {
@@ -3226,7 +3226,7 @@
   },
   "weighted_historical_scope": "Point-in-time price factors with forward score allocator geometry; NOT the historical six-factor fundamental/Alpha investing strategy",
   "forty_stock_historical_warning": "Price-only equal weight across previously listed current-universe stocks, NOT a historical backtest of forward autonomous estimated-factor rankings",
-  "fundamentals_filing_cutoff": "2026-12-03",
+  "fundamentals_filing_cutoff": "2026-12-04",
   "fundamentals_coverage": {
     "fiscal_revenue": 38,
     "revenue_growth": 38,
@@ -3234,7 +3234,7 @@
   },
   "screener": {
     "status": "CURRENT_CROSS_SECTION_ONLY",
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "formula": "30% sourced supply-chain exploratory Alpha (if 45%+ coverage), 20% price monitor, 20% revenue growth, 15% inverse P/S, 5% log market cap, 10% inverse realized volatility; available weights renormalized, min 75% and at least one fundamental factor",
     "universe_survivorship": "Current 40 names, not historical constituents",
     "ranked": [
@@ -4224,8 +4224,8 @@
           "size": 0.05,
           "risk": 0.1
         },
-        "market_cap_proxy_usd": 36373186111,
-        "price_to_sales_proxy": 7.717,
+        "market_cap_proxy_usd": 36375907229,
+        "price_to_sales_proxy": 7.718,
         "revenue_fy_usd": 4713100000.0,
         "revenue_growth_yoy": 0.07076972010178118,
         "revenue_filed": "2026-05-21",
@@ -122860,8 +122860,8 @@
         "exposure": 1.0
       }
     ],
-    "latest_vix_close": 18.38,
-    "latest_vix_date": "2026-12-02",
+    "latest_vix_close": 18.46,
+    "latest_vix_date": "2026-12-03",
     "source": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
     "source_provider": "Cboe VIX daily close",
     "fetch_error": null,
@@ -122904,7 +122904,7 @@
     "status": "ARCHIVED_8_NAME_NON_EXECUTABLE",
     "strategy_id": "LEGACY_8_NAME_SCREEN_ARCHIVED",
     "display_in_active_portfolio": false,
-    "signal_as_of": "2026-12-03",
+    "signal_as_of": "2026-12-04",
     "signal_last_completed_price_date": "2026-12-03",
     "first_eligible_execution": "next completed US session close after signal snapshot; not a filled order",
     "rebalancing": "ARCHIVED reference only; never executable",
