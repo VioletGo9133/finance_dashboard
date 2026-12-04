@@ -1,10 +1,10 @@
 {
   "as_of": "2026-12-04",
-  "price_date": "2026-12-03",
-  "previous_price_date": "2026-12-02",
+  "price_date": "2026-12-04",
+  "previous_price_date": "2026-12-03",
   "mode": "partial",
   "model_version": "v3.2-40-multihop-proxy",
-  "retrieved_at_utc": "2026-12-04T11:12:17.442615+00:00",
+  "retrieved_at_utc": "2026-12-04T21:34:16.550075+00:00",
   "suppliers": [
     {
       "ticker": "TSM",
@@ -209,7 +209,7 @@
         "tightness": 47.73,
         "customer_momentum": 20.45,
         "policy": null,
-        "residual_momentum": 12.82
+        "residual_momentum": 20.51
       },
       "factor_sources": {
         "tightness": [
@@ -230,10 +230,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 376.05,
-      "previous_close": 370.61,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 358.41,
+      "previous_close": 376.05,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/TSM?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -242,13 +242,13 @@
       "indirect_clients": 0,
       "paths": 1,
       "third_hop_clients": 0,
-      "monitor_score": 12.82,
+      "monitor_score": 19.49,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.35,
       "alpha": null,
-      "provisional_alpha": 31.05,
+      "provisional_alpha": 32.15,
       "previous_alpha": null,
-      "previous_provisional_alpha": null,
+      "previous_provisional_alpha": 31.05,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -453,9 +453,9 @@
         "acceleration": null,
         "demand": 33.33,
         "tightness": 84.09,
-        "customer_momentum": 95.45,
+        "customer_momentum": 86.36,
         "policy": null,
-        "residual_momentum": 64.1
+        "residual_momentum": 46.15
       },
       "factor_sources": {
         "demand": [
@@ -484,10 +484,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 344.08,
-      "previous_close": 340.36,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 317.18,
+      "previous_close": 344.08,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/AVGO?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -496,13 +496,13 @@
       "indirect_clients": 0,
       "paths": 2,
       "third_hop_clients": 0,
-      "monitor_score": 53.84,
+      "monitor_score": 35.89,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.6,
       "alpha": null,
-      "provisional_alpha": 64.11,
+      "provisional_alpha": 60.35,
       "previous_alpha": null,
-      "previous_provisional_alpha": null,
+      "previous_provisional_alpha": 64.11,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -707,9 +707,9 @@
         "acceleration": 37.5,
         "demand": 75.0,
         "tightness": 84.09,
-        "customer_momentum": 54.55,
+        "customer_momentum": 56.82,
         "policy": null,
-        "residual_momentum": 84.62
+        "residual_momentum": 92.31
       },
       "factor_sources": {
         "demand": [
@@ -741,10 +741,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 201.15,
-      "previous_close": 198.88,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 196.05,
+      "previous_close": 201.15,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/ANET?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -753,13 +753,13 @@
       "indirect_clients": 0,
       "paths": 2,
       "third_hop_clients": 0,
-      "monitor_score": 83.59,
+      "monitor_score": 92.31,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.9,
       "alpha": null,
-      "provisional_alpha": 61.14,
+      "provisional_alpha": 61.95,
       "previous_alpha": null,
-      "previous_provisional_alpha": null,
+      "previous_provisional_alpha": 61.14,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -987,10 +987,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 270.04,
-      "previous_close": 260.64,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 244.3,
+      "previous_close": 270.04,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/COHR?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -999,13 +999,13 @@
       "indirect_clients": 0,
       "paths": 1,
       "third_hop_clients": 0,
-      "monitor_score": 100.0,
+      "monitor_score": 93.85,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.35,
       "alpha": null,
       "provisional_alpha": 43.51,
       "previous_alpha": null,
-      "previous_provisional_alpha": null,
+      "previous_provisional_alpha": 43.51,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -1212,7 +1212,7 @@
         "tightness": 47.73,
         "customer_momentum": 20.45,
         "policy": null,
-        "residual_momentum": 53.85
+        "residual_momentum": 76.92
       },
       "factor_sources": {
         "tightness": [
@@ -1233,10 +1233,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 612.64,
-      "previous_close": 587.32,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 577.87,
+      "previous_close": 612.64,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/LITE?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -1245,13 +1245,13 @@
       "indirect_clients": 0,
       "paths": 1,
       "third_hop_clients": 0,
-      "monitor_score": 70.26,
+      "monitor_score": 84.1,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.35,
       "alpha": null,
-      "provisional_alpha": 36.91,
+      "provisional_alpha": 40.21,
       "previous_alpha": null,
-      "previous_provisional_alpha": null,
+      "previous_provisional_alpha": 36.91,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -1458,7 +1458,7 @@
         "tightness": 84.09,
         "customer_momentum": 45.45,
         "policy": null,
-        "residual_momentum": 76.92
+        "residual_momentum": 58.97
       },
       "factor_sources": {
         "demand": [
@@ -1488,10 +1488,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 360.91,
-      "previous_close": 351.54,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 323.13,
+      "previous_close": 360.91,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/FN?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -1500,13 +1500,13 @@
       "indirect_clients": 0,
       "paths": 2,
       "third_hop_clients": 0,
-      "monitor_score": 81.02,
+      "monitor_score": 53.84,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.9,
       "alpha": null,
-      "provisional_alpha": 37.44,
+      "provisional_alpha": 36.44,
       "previous_alpha": null,
-      "previous_provisional_alpha": null,
+      "previous_provisional_alpha": 37.44,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -1711,9 +1711,9 @@
         "acceleration": null,
         "demand": 95.83,
         "tightness": 47.73,
-        "customer_momentum": 88.64,
+        "customer_momentum": 93.18,
         "policy": null,
-        "residual_momentum": 48.72
+        "residual_momentum": 51.28
       },
       "factor_sources": {
         "demand": [
@@ -1738,10 +1738,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 119.63,
-      "previous_close": 115.73,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 112.93,
+      "previous_close": 119.63,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/GLW?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -1750,13 +1750,13 @@
       "indirect_clients": 0,
       "paths": 1,
       "third_hop_clients": 0,
-      "monitor_score": 55.9,
+      "monitor_score": 61.54,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.6,
       "alpha": null,
-      "provisional_alpha": 78.08,
+      "provisional_alpha": 79.43,
       "previous_alpha": null,
-      "previous_provisional_alpha": null,
+      "previous_provisional_alpha": 78.08,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -1963,7 +1963,7 @@
         "tightness": 100.0,
         "customer_momentum": 81.82,
         "policy": null,
-        "residual_momentum": 30.77
+        "residual_momentum": 12.82
       },
       "factor_sources": {
         "demand": [
@@ -1992,10 +1992,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 230.19,
-      "previous_close": 229.88,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 205.1,
+      "previous_close": 230.19,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/CLS?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -2004,13 +2004,13 @@
       "indirect_clients": 0,
       "paths": 3,
       "third_hop_clients": 0,
-      "monitor_score": 47.18,
+      "monitor_score": 13.84,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.6,
       "alpha": null,
-      "provisional_alpha": 72.32,
+      "provisional_alpha": 70.83,
       "previous_alpha": null,
-      "previous_provisional_alpha": null,
+      "previous_provisional_alpha": 72.32,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -2217,7 +2217,7 @@
         "tightness": 47.73,
         "customer_momentum": 20.45,
         "policy": null,
-        "residual_momentum": 35.9
+        "residual_momentum": 61.54
       },
       "factor_sources": {
         "tightness": [
@@ -2238,10 +2238,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 761.1,
-      "previous_close": 719.51,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 727.08,
+      "previous_close": 761.1,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/MU?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -2250,13 +2250,13 @@
       "indirect_clients": 0,
       "paths": 1,
       "third_hop_clients": 0,
-      "monitor_score": 57.44,
+      "monitor_score": 75.9,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.35,
       "alpha": null,
-      "provisional_alpha": 34.35,
+      "provisional_alpha": 38.01,
       "previous_alpha": null,
-      "previous_provisional_alpha": null,
+      "previous_provisional_alpha": 34.35,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -2273,7 +2273,7 @@
         "tightness": null,
         "customer_momentum": null,
         "policy": null,
-        "residual_momentum": 46.15
+        "residual_momentum": 48.72
       },
       "factor_sources": {
         "residual_momentum": [
@@ -2285,10 +2285,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 205.54,
-      "previous_close": 202.97,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 191.54,
+      "previous_close": 205.54,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/VRT?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -2297,7 +2297,7 @@
       "indirect_clients": 0,
       "paths": 0,
       "third_hop_clients": 0,
-      "monitor_score": 53.33,
+      "monitor_score": 57.95,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.05,
       "alpha": null,
@@ -2320,7 +2320,7 @@
         "tightness": null,
         "customer_momentum": null,
         "policy": null,
-        "residual_momentum": 51.28
+        "residual_momentum": 56.41
       },
       "factor_sources": {
         "residual_momentum": [
@@ -2332,10 +2332,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 82.08,
-      "previous_close": 81.86,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 79.33,
+      "previous_close": 82.08,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/APH?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -2344,7 +2344,7 @@
       "indirect_clients": 0,
       "paths": 0,
       "third_hop_clients": 0,
-      "monitor_score": 42.05,
+      "monitor_score": 55.39,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.05,
       "alpha": null,
@@ -2557,7 +2557,7 @@
         "tightness": 84.09,
         "customer_momentum": 100.0,
         "policy": null,
-        "residual_momentum": 28.21
+        "residual_momentum": 43.59
       },
       "factor_sources": {
         "demand": [
@@ -2588,10 +2588,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 44.82,
-      "previous_close": 42.37,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 42.53,
+      "previous_close": 44.82,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/STM?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -2600,13 +2600,13 @@
       "indirect_clients": 0,
       "paths": 2,
       "third_hop_clients": 0,
-      "monitor_score": 29.23,
+      "monitor_score": 42.57,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.9,
       "alpha": null,
-      "provisional_alpha": 72.53,
+      "provisional_alpha": 73.38,
       "previous_alpha": null,
-      "previous_provisional_alpha": null,
+      "previous_provisional_alpha": 72.53,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -2811,9 +2811,9 @@
         "acceleration": null,
         "demand": 75.0,
         "tightness": 84.09,
-        "customer_momentum": 54.55,
+        "customer_momentum": 56.82,
         "policy": null,
-        "residual_momentum": 56.41
+        "residual_momentum": 66.67
       },
       "factor_sources": {
         "demand": [
@@ -2842,10 +2842,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 490.43,
-      "previous_close": 457.75,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 451.14,
+      "previous_close": 490.43,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/AMD?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -2854,13 +2854,13 @@
       "indirect_clients": 0,
       "paths": 2,
       "third_hop_clients": 0,
-      "monitor_score": 63.59,
+      "monitor_score": 65.64,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.6,
       "alpha": null,
-      "provisional_alpha": 70.61,
+      "provisional_alpha": 72.03,
       "previous_alpha": null,
-      "previous_provisional_alpha": null,
+      "previous_provisional_alpha": 70.61,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -3067,7 +3067,7 @@
         "tightness": 84.09,
         "customer_momentum": 63.64,
         "policy": null,
-        "residual_momentum": 71.79
+        "residual_momentum": 79.49
       },
       "factor_sources": {
         "demand": [
@@ -3096,10 +3096,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 161.45,
-      "previous_close": 153.92,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 151.91,
+      "previous_close": 161.45,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/MRVL?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -3108,13 +3108,13 @@
       "indirect_clients": 0,
       "paths": 2,
       "third_hop_clients": 0,
-      "monitor_score": 76.92,
+      "monitor_score": 79.49,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.6,
       "alpha": null,
-      "provisional_alpha": 63.75,
+      "provisional_alpha": 64.39,
       "previous_alpha": null,
-      "previous_provisional_alpha": null,
+      "previous_provisional_alpha": 63.75,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -3321,7 +3321,7 @@
         "tightness": 47.73,
         "customer_momentum": 72.73,
         "policy": null,
-        "residual_momentum": 17.95
+        "residual_momentum": 15.38
       },
       "factor_sources": {
         "demand": [
@@ -3350,10 +3350,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 115.92,
-      "previous_close": 112.56,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 111.99,
+      "previous_close": 115.92,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/CRUS?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -3362,13 +3362,13 @@
       "indirect_clients": 0,
       "paths": 1,
       "third_hop_clients": 0,
-      "monitor_score": 10.77,
+      "monitor_score": 10.25,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.9,
       "alpha": null,
-      "provisional_alpha": 48.39,
+      "provisional_alpha": 48.24,
       "previous_alpha": null,
-      "previous_provisional_alpha": null,
+      "previous_provisional_alpha": 48.39,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -3575,7 +3575,7 @@
         "tightness": 47.73,
         "customer_momentum": 72.73,
         "policy": null,
-        "residual_momentum": 20.51
+        "residual_momentum": 28.21
       },
       "factor_sources": {
         "demand": [
@@ -3600,10 +3600,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 169.03,
-      "previous_close": 166.6,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 161.97,
+      "previous_close": 169.03,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/QCOM?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -3612,13 +3612,13 @@
       "indirect_clients": 0,
       "paths": 1,
       "third_hop_clients": 0,
-      "monitor_score": 14.36,
+      "monitor_score": 16.93,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.6,
       "alpha": null,
-      "provisional_alpha": 35.3,
+      "provisional_alpha": 35.94,
       "previous_alpha": null,
-      "previous_provisional_alpha": null,
+      "previous_provisional_alpha": 35.3,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -3854,10 +3854,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 81.94,
-      "previous_close": 77.3,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 81.69,
+      "previous_close": 81.94,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/SWKS?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -3866,13 +3866,13 @@
       "indirect_clients": 0,
       "paths": 1,
       "third_hop_clients": 0,
-      "monitor_score": 5.64,
+      "monitor_score": 6.67,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.9,
       "alpha": null,
       "provisional_alpha": 35.32,
       "previous_alpha": null,
-      "previous_provisional_alpha": null,
+      "previous_provisional_alpha": 35.32,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -4079,7 +4079,7 @@
         "tightness": 22.73,
         "customer_momentum": 20.45,
         "policy": null,
-        "residual_momentum": 15.38
+        "residual_momentum": 10.26
       },
       "factor_sources": {
         "tightness": [
@@ -4104,10 +4104,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 40.41,
-      "previous_close": 39.0,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 36.95,
+      "previous_close": 40.41,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/UCTT?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -4116,13 +4116,13 @@
       "indirect_clients": 1,
       "paths": 2,
       "third_hop_clients": 1,
-      "monitor_score": 26.66,
+      "monitor_score": 15.39,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.35,
       "alpha": null,
-      "provisional_alpha": 20.7,
+      "provisional_alpha": 19.97,
       "previous_alpha": null,
-      "previous_provisional_alpha": null,
+      "previous_provisional_alpha": 20.7,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -4139,7 +4139,7 @@
         "tightness": null,
         "customer_momentum": null,
         "policy": null,
-        "residual_momentum": 43.59
+        "residual_momentum": 38.46
       },
       "factor_sources": {
         "residual_momentum": [
@@ -4151,10 +4151,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 71.55,
-      "previous_close": 69.76,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 66.39,
+      "previous_close": 71.55,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/ON?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -4163,7 +4163,7 @@
       "indirect_clients": 0,
       "paths": 0,
       "third_hop_clients": 0,
-      "monitor_score": 42.57,
+      "monitor_score": 28.2,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.05,
       "alpha": null,
@@ -4186,7 +4186,7 @@
         "tightness": null,
         "customer_momentum": null,
         "policy": null,
-        "residual_momentum": 74.36
+        "residual_momentum": 53.85
       },
       "factor_sources": {
         "residual_momentum": [
@@ -4198,10 +4198,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 286.82,
-      "previous_close": 263.51,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 268.6,
+      "previous_close": 286.82,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/NXPI?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -4210,7 +4210,7 @@
       "indirect_clients": 0,
       "paths": 0,
       "third_hop_clients": 0,
-      "monitor_score": 68.2,
+      "monitor_score": 56.93,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.05,
       "alpha": null,
@@ -4233,7 +4233,7 @@
         "tightness": null,
         "customer_momentum": null,
         "policy": null,
-        "residual_momentum": 89.74
+        "residual_momentum": 87.18
       },
       "factor_sources": {
         "residual_momentum": [
@@ -4245,10 +4245,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 1458.09,
-      "previous_close": 1371.6,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 1339.74,
+      "previous_close": 1458.09,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/MPWR?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -4257,7 +4257,7 @@
       "indirect_clients": 0,
       "paths": 0,
       "third_hop_clients": 0,
-      "monitor_score": 85.64,
+      "monitor_score": 75.9,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.05,
       "alpha": null,
@@ -4280,7 +4280,7 @@
         "tightness": null,
         "customer_momentum": null,
         "policy": null,
-        "residual_momentum": 0.0
+        "residual_momentum": 2.56
       },
       "factor_sources": {
         "residual_momentum": [
@@ -4292,10 +4292,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 66.84,
-      "previous_close": 61.83,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 62.5,
+      "previous_close": 66.84,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/MCHP?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -4304,7 +4304,7 @@
       "indirect_clients": 0,
       "paths": 0,
       "third_hop_clients": 0,
-      "monitor_score": 19.49,
+      "monitor_score": 16.92,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.05,
       "alpha": null,
@@ -4517,7 +4517,7 @@
         "tightness": 9.09,
         "customer_momentum": 20.45,
         "policy": null,
-        "residual_momentum": 10.26
+        "residual_momentum": 17.95
       },
       "factor_sources": {
         "tightness": [
@@ -4540,10 +4540,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 344.08,
-      "previous_close": 331.23,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 321.6,
+      "previous_close": 344.08,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/AMAT?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -4552,13 +4552,13 @@
       "indirect_clients": 1,
       "paths": 1,
       "third_hop_clients": 0,
-      "monitor_score": 13.34,
+      "monitor_score": 14.87,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.35,
       "alpha": null,
-      "provisional_alpha": 14.13,
+      "provisional_alpha": 15.22,
       "previous_alpha": null,
-      "previous_provisional_alpha": null,
+      "previous_provisional_alpha": 14.13,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -4765,7 +4765,7 @@
         "tightness": 9.09,
         "customer_momentum": 20.45,
         "policy": null,
-        "residual_momentum": 23.08
+        "residual_momentum": 41.03
       },
       "factor_sources": {
         "tightness": [
@@ -4788,10 +4788,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 210.94,
-      "previous_close": 199.11,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 196.5,
+      "previous_close": 210.94,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/LRCX?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -4800,13 +4800,13 @@
       "indirect_clients": 1,
       "paths": 1,
       "third_hop_clients": 0,
-      "monitor_score": 27.18,
+      "monitor_score": 34.87,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.35,
       "alpha": null,
-      "provisional_alpha": 15.96,
+      "provisional_alpha": 18.52,
       "previous_alpha": null,
-      "previous_provisional_alpha": null,
+      "previous_provisional_alpha": 15.96,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -5013,7 +5013,7 @@
         "tightness": 9.09,
         "customer_momentum": 20.45,
         "policy": null,
-        "residual_momentum": 58.97
+        "residual_momentum": 69.23
       },
       "factor_sources": {
         "tightness": [
@@ -5036,10 +5036,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 154.29,
-      "previous_close": 146.96,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 145.65,
+      "previous_close": 154.29,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/KLAC?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -5048,13 +5048,13 @@
       "indirect_clients": 1,
       "paths": 1,
       "third_hop_clients": 0,
-      "monitor_score": 53.84,
+      "monitor_score": 55.9,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.35,
       "alpha": null,
-      "provisional_alpha": 21.08,
+      "provisional_alpha": 22.55,
       "previous_alpha": null,
-      "previous_provisional_alpha": null,
+      "previous_provisional_alpha": 21.08,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -5284,10 +5284,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 1368.22,
-      "previous_close": 1311.45,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 1323.35,
+      "previous_close": 1368.22,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/ASML?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -5302,7 +5302,7 @@
       "alpha": null,
       "provisional_alpha": 13.39,
       "previous_alpha": null,
-      "previous_provisional_alpha": null,
+      "previous_provisional_alpha": 13.39,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -5509,7 +5509,7 @@
         "tightness": 9.09,
         "customer_momentum": 20.45,
         "policy": null,
-        "residual_momentum": 82.05
+        "residual_momentum": 89.74
       },
       "factor_sources": {
         "tightness": [
@@ -5532,10 +5532,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 203.13,
-      "previous_close": 194.71,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 188.83,
+      "previous_close": 203.13,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/ONTO?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -5544,13 +5544,13 @@
       "indirect_clients": 1,
       "paths": 1,
       "third_hop_clients": 0,
-      "monitor_score": 71.79,
+      "monitor_score": 76.41,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.35,
       "alpha": null,
-      "provisional_alpha": 24.38,
+      "provisional_alpha": 25.48,
       "previous_alpha": null,
-      "previous_provisional_alpha": null,
+      "previous_provisional_alpha": 24.38,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -5567,7 +5567,7 @@
         "tightness": null,
         "customer_momentum": null,
         "policy": null,
-        "residual_momentum": 92.31
+        "residual_momentum": 82.05
       },
       "factor_sources": {
         "residual_momentum": [
@@ -5579,10 +5579,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 110.75,
-      "previous_close": 105.13,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 105.62,
+      "previous_close": 110.75,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/ACLS?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -5591,7 +5591,7 @@
       "indirect_clients": 0,
       "paths": 0,
       "third_hop_clients": 0,
-      "monitor_score": 69.75,
+      "monitor_score": 61.54,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.05,
       "alpha": null,
@@ -5626,10 +5626,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 170.78,
-      "previous_close": 153.67,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 159.35,
+      "previous_close": 170.78,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/ENTG?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -5638,7 +5638,7 @@
       "indirect_clients": 0,
       "paths": 0,
       "third_hop_clients": 0,
-      "monitor_score": 95.9,
+      "monitor_score": 96.92,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.05,
       "alpha": null,
@@ -5661,7 +5661,7 @@
         "tightness": null,
         "customer_momentum": null,
         "policy": null,
-        "residual_momentum": 87.18
+        "residual_momentum": 84.62
       },
       "factor_sources": {
         "residual_momentum": [
@@ -5673,10 +5673,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 223.27,
-      "previous_close": 210.47,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 208.82,
+      "previous_close": 223.27,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/MKSI?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -5685,7 +5685,7 @@
       "indirect_clients": 0,
       "paths": 0,
       "third_hop_clients": 0,
-      "monitor_score": 83.08,
+      "monitor_score": 85.64,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.05,
       "alpha": null,
@@ -5708,7 +5708,7 @@
         "tightness": null,
         "customer_momentum": null,
         "policy": null,
-        "residual_momentum": 66.67
+        "residual_momentum": 64.1
       },
       "factor_sources": {
         "residual_momentum": [
@@ -5720,10 +5720,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 86.63,
-      "previous_close": 81.24,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 79.83,
+      "previous_close": 86.63,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/FORM?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -5732,7 +5732,7 @@
       "indirect_clients": 0,
       "paths": 0,
       "third_hop_clients": 0,
-      "monitor_score": 67.69,
+      "monitor_score": 68.2,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.05,
       "alpha": null,
@@ -5755,7 +5755,7 @@
         "tightness": null,
         "customer_momentum": null,
         "policy": null,
-        "residual_momentum": 69.23
+        "residual_momentum": 71.79
       },
       "factor_sources": {
         "residual_momentum": [
@@ -5767,10 +5767,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 376.18,
-      "previous_close": 357.15,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 355.17,
+      "previous_close": 376.18,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/DELL?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -5779,7 +5779,7 @@
       "indirect_clients": 0,
       "paths": 0,
       "third_hop_clients": 0,
-      "monitor_score": 78.46,
+      "monitor_score": 78.97,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.05,
       "alpha": null,
@@ -5802,7 +5802,7 @@
         "tightness": null,
         "customer_momentum": null,
         "policy": null,
-        "residual_momentum": 25.64
+        "residual_momentum": 35.9
       },
       "factor_sources": {
         "residual_momentum": [
@@ -5814,10 +5814,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 48.01,
-      "previous_close": 46.13,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 46.22,
+      "previous_close": 48.01,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/HPE?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -5826,7 +5826,7 @@
       "indirect_clients": 0,
       "paths": 0,
       "third_hop_clients": 0,
-      "monitor_score": 35.9,
+      "monitor_score": 54.36,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.05,
       "alpha": null,
@@ -5849,7 +5849,7 @@
         "tightness": null,
         "customer_momentum": null,
         "policy": null,
-        "residual_momentum": 2.56
+        "residual_momentum": 0.0
       },
       "factor_sources": {
         "residual_momentum": [
@@ -5861,10 +5861,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 25.93,
-      "previous_close": 25.58,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 24.53,
+      "previous_close": 25.93,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/SMCI?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -5873,7 +5873,7 @@
       "indirect_clients": 0,
       "paths": 0,
       "third_hop_clients": 0,
-      "monitor_score": 9.74,
+      "monitor_score": 13.33,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.05,
       "alpha": null,
@@ -5896,7 +5896,7 @@
         "tightness": null,
         "customer_momentum": null,
         "policy": null,
-        "residual_momentum": 33.33
+        "residual_momentum": 30.77
       },
       "factor_sources": {
         "residual_momentum": [
@@ -5908,10 +5908,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 356.01,
-      "previous_close": 352.11,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 342.78,
+      "previous_close": 356.01,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/ETN?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -5920,7 +5920,7 @@
       "indirect_clients": 0,
       "paths": 0,
       "third_hop_clients": 0,
-      "monitor_score": 30.25,
+      "monitor_score": 37.95,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.05,
       "alpha": null,
@@ -5943,7 +5943,7 @@
         "tightness": null,
         "customer_momentum": null,
         "policy": null,
-        "residual_momentum": 41.03
+        "residual_momentum": 33.33
       },
       "factor_sources": {
         "residual_momentum": [
@@ -5955,10 +5955,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 454.92,
-      "previous_close": 448.74,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 442.85,
+      "previous_close": 454.92,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/HUBB?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -5967,7 +5967,7 @@
       "indirect_clients": 0,
       "paths": 0,
       "third_hop_clients": 0,
-      "monitor_score": 28.72,
+      "monitor_score": 31.28,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.05,
       "alpha": null,
@@ -6002,10 +6002,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 183.13,
-      "previous_close": 181.99,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 168.85,
+      "previous_close": 183.13,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/POWL?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -6014,7 +6014,7 @@
       "indirect_clients": 0,
       "paths": 0,
       "third_hop_clients": 0,
-      "monitor_score": 83.08,
+      "monitor_score": 85.13,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.05,
       "alpha": null,
@@ -6037,7 +6037,7 @@
         "tightness": null,
         "customer_momentum": null,
         "policy": null,
-        "residual_momentum": 38.46
+        "residual_momentum": 23.08
       },
       "factor_sources": {
         "residual_momentum": [
@@ -6049,10 +6049,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 841.39,
-      "previous_close": 819.28,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 785.17,
+      "previous_close": 841.39,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/GEV?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -6061,7 +6061,7 @@
       "indirect_clients": 0,
       "paths": 0,
       "third_hop_clients": 0,
-      "monitor_score": 44.62,
+      "monitor_score": 41.54,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.05,
       "alpha": null,
@@ -6272,9 +6272,9 @@
         "acceleration": null,
         "demand": 75.0,
         "tightness": 68.18,
-        "customer_momentum": 54.55,
+        "customer_momentum": 50.0,
         "policy": null,
-        "residual_momentum": 61.54
+        "residual_momentum": 25.64
       },
       "factor_sources": {
         "demand": [
@@ -6303,10 +6303,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 263.5,
-      "previous_close": 261.14,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 248.05,
+      "previous_close": 263.5,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/CEG?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -6315,13 +6315,13 @@
       "indirect_clients": 0,
       "paths": 2,
       "third_hop_clients": 0,
-      "monitor_score": 46.16,
+      "monitor_score": 32.82,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.6,
       "alpha": null,
-      "provisional_alpha": 67.06,
+      "provisional_alpha": 62.93,
       "previous_alpha": null,
-      "previous_provisional_alpha": null,
+      "previous_provisional_alpha": 67.06,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -6526,9 +6526,9 @@
         "acceleration": null,
         "demand": 95.83,
         "tightness": 27.27,
-        "customer_momentum": 88.64,
+        "customer_momentum": 93.18,
         "policy": null,
-        "residual_momentum": 79.49
+        "residual_momentum": 74.36
       },
       "factor_sources": {
         "demand": [
@@ -6553,10 +6553,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 133.72,
-      "previous_close": 134.14,
-      "price_date": "2026-12-03",
-      "previous_price_date": "2026-12-02",
+      "close": 129.05,
+      "previous_close": 133.72,
+      "price_date": "2026-12-04",
+      "previous_price_date": "2026-12-03",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/VST?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -6565,13 +6565,13 @@
       "indirect_clients": 0,
       "paths": 1,
       "third_hop_clients": 0,
-      "monitor_score": 53.85,
+      "monitor_score": 65.13,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.6,
       "alpha": null,
-      "provisional_alpha": 75.53,
+      "provisional_alpha": 76.24,
       "previous_alpha": null,
-      "previous_provisional_alpha": null,
+      "previous_provisional_alpha": 75.53,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     }
@@ -7324,8 +7324,8 @@
     },
     "classification_counts": {
       "energy": 1,
-      "storage": 2,
-      "power": 3
+      "power": 3,
+      "storage": 2
     },
     "unverified_is_unknown": true
   },
@@ -9537,5 +9537,5 @@
       "method": "disclosed_customer_revenue_share_change_pp"
     }
   ],
-  "quant_source_fingerprint": "ffad041dc085338c9c28a71a327ce8a6c0e1d4084f544141cc382a459e6aa2f9"
+  "quant_source_fingerprint": "9ffb9c7d1684d18563299666ae4dd13925fff2a8dcf471082d067680c3c6d4ba"
 }
