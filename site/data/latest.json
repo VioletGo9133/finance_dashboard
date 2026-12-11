@@ -4,7 +4,7 @@
   "previous_price_date": "2026-12-09",
   "mode": "partial",
   "model_version": "v3.2-40-multihop-proxy",
-  "retrieved_at_utc": "2026-12-11T06:44:12.228332+00:00",
+  "retrieved_at_utc": "2026-12-11T11:43:21.879991+00:00",
   "suppliers": [
     {
       "ticker": "TSM",
@@ -297,7 +297,7 @@
       "alpha": null,
       "provisional_alpha": 31.05,
       "previous_alpha": null,
-      "previous_provisional_alpha": 35.19,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -600,7 +600,7 @@
       "alpha": null,
       "provisional_alpha": 58.86,
       "previous_alpha": null,
-      "previous_provisional_alpha": 58.07,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -906,7 +906,7 @@
       "alpha": null,
       "provisional_alpha": 63.08,
       "previous_alpha": null,
-      "previous_provisional_alpha": 61.43,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -1201,7 +1201,7 @@
       "alpha": null,
       "provisional_alpha": 43.51,
       "previous_alpha": null,
-      "previous_provisional_alpha": 48.01,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -1496,7 +1496,7 @@
       "alpha": null,
       "provisional_alpha": 42.04,
       "previous_alpha": null,
-      "previous_provisional_alpha": 46.18,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -1800,7 +1800,7 @@
       "alpha": null,
       "provisional_alpha": 37.87,
       "previous_alpha": null,
-      "previous_provisional_alpha": 37.01,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -2099,7 +2099,7 @@
       "alpha": null,
       "provisional_alpha": 81.0,
       "previous_alpha": null,
-      "previous_provisional_alpha": 81.64,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -2402,7 +2402,7 @@
       "alpha": null,
       "provisional_alpha": 75.24,
       "previous_alpha": null,
-      "previous_provisional_alpha": 70.05,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -2697,7 +2697,7 @@
       "alpha": null,
       "provisional_alpha": 41.67,
       "previous_alpha": null,
-      "previous_provisional_alpha": 46.55,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -3096,7 +3096,7 @@
       "alpha": null,
       "provisional_alpha": 65.33,
       "previous_alpha": null,
-      "previous_provisional_alpha": 67.18,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -3399,7 +3399,7 @@
       "alpha": null,
       "provisional_alpha": 70.11,
       "previous_alpha": null,
-      "previous_provisional_alpha": 67.19,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -3702,7 +3702,7 @@
       "alpha": null,
       "provisional_alpha": 62.33,
       "previous_alpha": null,
-      "previous_provisional_alpha": 65.74,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -4005,7 +4005,7 @@
       "alpha": null,
       "provisional_alpha": 49.05,
       "previous_alpha": null,
-      "previous_provisional_alpha": 49.8,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -4304,7 +4304,7 @@
       "alpha": null,
       "provisional_alpha": 38.42,
       "previous_alpha": null,
-      "previous_provisional_alpha": 39.13,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -4607,7 +4607,7 @@
       "alpha": null,
       "provisional_alpha": 36.83,
       "previous_alpha": null,
-      "previous_provisional_alpha": 38.44,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -4906,7 +4906,7 @@
       "alpha": null,
       "provisional_alpha": 18.51,
       "previous_alpha": null,
-      "previous_provisional_alpha": 23.38,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -5391,7 +5391,7 @@
       "alpha": null,
       "provisional_alpha": 15.22,
       "previous_alpha": null,
-      "previous_provisional_alpha": 10.72,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -5688,7 +5688,7 @@
       "alpha": null,
       "provisional_alpha": 15.59,
       "previous_alpha": null,
-      "previous_provisional_alpha": 10.36,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -5985,7 +5985,7 @@
       "alpha": null,
       "provisional_alpha": 20.35,
       "previous_alpha": null,
-      "previous_provisional_alpha": 14.75,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -6282,7 +6282,7 @@
       "alpha": null,
       "provisional_alpha": 14.13,
       "previous_alpha": null,
-      "previous_provisional_alpha": 8.52,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -6579,7 +6579,7 @@
       "alpha": null,
       "provisional_alpha": 17.79,
       "previous_alpha": null,
-      "previous_provisional_alpha": 14.02,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -7399,7 +7399,7 @@
       "alpha": null,
       "provisional_alpha": 65.49,
       "previous_alpha": null,
-      "previous_provisional_alpha": 63.0,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -7698,7 +7698,7 @@
       "alpha": null,
       "provisional_alpha": 77.8,
       "previous_alpha": null,
-      "previous_provisional_alpha": 77.8,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     }
@@ -8107,6 +8107,78 @@
   ],
   "policy_candidates": [
     {
+      "date": "2026-12-11",
+      "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
+      "source": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
+      "source": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Eliminating Accessibility Barriers",
+      "source": "https://www.federalregister.gov/documents/2026/12/11/2026-25281/eliminating-accessibility-barriers",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "TRICARE; Removal of Temporary Regulation Change Resulting From Coronavirus Disease 2019 (COVID-19); Permanently Establishing Freestanding End-Stage Renal Disease (ESRD) Facilities as TRICARE-Authorized Institutional Providers With Reimbursement Methodology",
+      "source": "https://www.federalregister.gov/documents/2026/12/11/2026-25273/tricare-removal-of-temporary-regulation-change-resulting-from-coronavirus-disease-2019-covid-19",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Termination of Family Reunification Parole Processes for Colombians, Cubans, Ecuadorians, Guatemalans, Haitians, Hondurans, and Salvadorans",
+      "source": "https://www.federalregister.gov/documents/2026/12/11/2026-25224/termination-of-family-reunification-parole-processes-for-colombians-cubans-ecuadorians-guatemalans",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "National Council on the Arts 221st Meeting",
+      "source": "https://www.federalregister.gov/documents/2026/12/11/2026-25213/national-council-on-the-arts-221st-meeting",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to a Marine Geophysical Survey in the Nauru Basin of Greater Micronesia in the Northwest Pacific Ocean",
+      "source": "https://www.federalregister.gov/documents/2026/12/11/2026-25196/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-a",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Schedules for Atlantic Shark Identification Workshops and Protected Species Safe Handling, Release, and Identification Workshops",
+      "source": "https://www.federalregister.gov/documents/2026/12/11/2026-25195/schedules-for-atlantic-shark-identification-workshops-and-protected-species-safe-handling-release",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Removal of Reporting Requirements",
+      "source": "https://www.federalregister.gov/documents/2026/12/11/2026-25183/removal-of-reporting-requirements",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Procedures for Implementing the Freedom of Information Act (FOIA)",
+      "source": "https://www.federalregister.gov/documents/2026/12/11/2026-25181/procedures-for-implementing-the-freedom-of-information-act-foia",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Reducing Federal Burden for Head Start Programs",
+      "source": "https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Submission for OMB Review, Comment Request, Proposed Collection: Native American Library Services Enhancement Grants Notice of Funding Opportunity",
+      "source": "https://www.federalregister.gov/documents/2026/12/11/2026-25160/submission-for-omb-review-comment-request-proposed-collection-native-american-library-services",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
       "date": "2026-12-10",
       "title": "Revisions to Syria's Country Group Status Under the Export Administration Regulations",
       "source": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations",
@@ -8116,60 +8188,6 @@
       "date": "2026-12-10",
       "title": "Certain Shopping Carts and Parts Thereof From the People's Republic of China: Initiation of Less-Than-Fair-Value Investigation",
       "source": "https://www.federalregister.gov/documents/2026/12/10/2026-25120/certain-shopping-carts-and-parts-thereof-from-the-peoples-republic-of-china-initiation-of",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Submission for OMB Review, Comment Request, Proposed Collection: IMLS Native Hawaiian Library Services Grants Notice of Funding Opportunity",
-      "source": "https://www.federalregister.gov/documents/2026/12/10/2026-25089/submission-for-omb-review-comment-request-proposed-collection-imls-native-hawaiian-library-services",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Natural Gas Pipeline Company of America, LLC; Notice of Schedule for the Preparation of an Environmental Assessment for the Proposed Amarillo Expansion Project",
-      "source": "https://www.federalregister.gov/documents/2026/12/10/2026-25085/natural-gas-pipeline-company-of-america-llc-notice-of-schedule-for-the-preparation-of-an",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Solicitation of Nominations for Appointment to the Advisory Committee to the Director",
-      "source": "https://www.federalregister.gov/documents/2026/12/10/2026-25059/solicitation-of-nominations-for-appointment-to-the-advisory-committee-to-the-director",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Fiduciary Duties in Selecting Designated Investment Alternatives",
-      "source": "https://www.federalregister.gov/documents/2026/12/10/2026-25049/fiduciary-duties-in-selecting-designated-investment-alternatives",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Transparency in Property Broker Transactions",
-      "source": "https://www.federalregister.gov/documents/2026/12/10/2026-25048/transparency-in-property-broker-transactions",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Nebraska: Approval of State Coal Combustion Residuals Permit Program",
-      "source": "https://www.federalregister.gov/documents/2026/12/10/2026-25033/nebraska-approval-of-state-coal-combustion-residuals-permit-program",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Amendment of Class E Airspace Over Pittsfield, ME",
-      "source": "https://www.federalregister.gov/documents/2026/12/10/2026-25025/amendment-of-class-e-airspace-over-pittsfield-me",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Thomas Syverson, M.D.; Decision and Order",
-      "source": "https://www.federalregister.gov/documents/2026/12/10/2026-25020/thomas-syverson-md-decision-and-order",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Notice of Request for Clearance of a New Information Collection: Intermodal Freight Facilities Air-to-Truck and Mail Cargo Geospatial Data Update",
-      "source": "https://www.federalregister.gov/documents/2026/12/10/2026-25014/notice-of-request-for-clearance-of-a-new-information-collection-intermodal-freight-facilities",
       "status": "UNREVIEWED policy candidate; excluded from factor scores"
     },
     {
@@ -8215,18 +8233,6 @@
       "status": "UNREVIEWED policy candidate; excluded from factor scores"
     },
     {
-      "date": "2026-12-09",
-      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Petition for CNMI-Only Nonimmigrant Transition Worker and Semiannual Report for CW-1 Employers",
-      "source": "https://www.federalregister.gov/documents/2026/12/09/2026-24986/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "Medical Devices; General Hospital and Personal Use Devices; Classification of the Body Temperature Sensing Software",
-      "source": "https://www.federalregister.gov/documents/2026/12/09/2026-24984/medical-devices-general-hospital-and-personal-use-devices-classification-of-the-body-temperature",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
       "date": "2026-12-08",
       "title": "Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for Polysilicon and Polysilicon Derivatives Under Proclamation 11052",
       "source": "https://www.federalregister.gov/documents/2026/12/08/2026-24863/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for",
@@ -8248,12 +8254,6 @@
       "date": "2026-12-07",
       "title": "Notice of Clarifications to the Harmonized Tariff Schedule of the United States for Duties Imposed by Presidential Proclamation 11052",
       "source": "https://www.federalregister.gov/documents/2026/12/07/2026-24712/notice-of-clarifications-to-the-harmonized-tariff-schedule-of-the-united-states-for-duties-imposed",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Nordwind Airlines, Leningradskaya Str., Building 25, Office 27.28, Khimki City, 141402, Russia; Order Renewing Temporary Denial of Export Privileges",
-      "source": "https://www.federalregister.gov/documents/2026/12/07/2026-24774/nordwind-airlines-leningradskaya-str-building-25-office-2728-khimki-city-141402-russia-order",
       "status": "UNREVIEWED policy candidate; excluded from factor scores"
     },
     {
@@ -8476,9 +8476,9 @@
       "quantities": "unknown_without_primary_source"
     },
     "classification_counts": {
-      "energy": 1,
       "storage": 2,
-      "power": 3
+      "power": 3,
+      "energy": 1
     },
     "unverified_is_unknown": true
   },
