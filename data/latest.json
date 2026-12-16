@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "price_date": "2026-12-14",
   "previous_price_date": "2026-12-11",
   "mode": "partial",
   "model_version": "v3.2-40-multihop-proxy",
-  "retrieved_at_utc": "2026-12-15T16:10:43.892107+00:00",
+  "retrieved_at_utc": "2026-12-16T06:44:30.005216+00:00",
   "suppliers": [
     {
       "ticker": "TSM",
@@ -274,6 +274,13 @@
         },
         {
           "date": "2026-12-15",
+          "alpha": 30.69,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
+        },
+        {
+          "date": "2026-12-16",
           "alpha": 30.69,
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
@@ -597,6 +604,13 @@
         },
         {
           "date": "2026-12-15",
+          "alpha": 54.46,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.6
+        },
+        {
+          "date": "2026-12-16",
           "alpha": 54.46,
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
@@ -928,6 +942,13 @@
         },
         {
           "date": "2026-12-15",
+          "alpha": 61.61,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.9
+        },
+        {
+          "date": "2026-12-16",
           "alpha": 61.61,
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
@@ -1266,6 +1287,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.35
+        },
+        {
+          "date": "2026-12-16",
+          "alpha": 43.51,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
         }
       ],
       "factors": {
@@ -1589,6 +1617,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.35
+        },
+        {
+          "date": "2026-12-16",
+          "alpha": 43.14,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
         }
       ],
       "factors": {
@@ -1908,6 +1943,13 @@
         },
         {
           "date": "2026-12-15",
+          "alpha": 38.29,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.9
+        },
+        {
+          "date": "2026-12-16",
           "alpha": 38.29,
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
@@ -2244,6 +2286,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.6
+        },
+        {
+          "date": "2026-12-16",
+          "alpha": 81.21,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.6
         }
       ],
       "factors": {
@@ -2567,6 +2616,13 @@
         },
         {
           "date": "2026-12-15",
+          "alpha": 75.02,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.6
+        },
+        {
+          "date": "2026-12-16",
           "alpha": 75.02,
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
@@ -2898,6 +2954,13 @@
         },
         {
           "date": "2026-12-15",
+          "alpha": 42.04,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
+        },
+        {
+          "date": "2026-12-16",
           "alpha": 42.04,
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
@@ -3319,6 +3382,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.9
+        },
+        {
+          "date": "2026-12-16",
+          "alpha": 68.12,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.9
         }
       ],
       "factors": {
@@ -3648,6 +3718,13 @@
         },
         {
           "date": "2026-12-15",
+          "alpha": 68.75,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.6
+        },
+        {
+          "date": "2026-12-16",
           "alpha": 68.75,
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
@@ -3983,6 +4060,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.6
+        },
+        {
+          "date": "2026-12-16",
+          "alpha": 66.17,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.6
         }
       ],
       "factors": {
@@ -4310,6 +4394,13 @@
         },
         {
           "date": "2026-12-15",
+          "alpha": 49.33,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.9
+        },
+        {
+          "date": "2026-12-16",
           "alpha": 49.33,
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
@@ -4645,6 +4736,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.6
+        },
+        {
+          "date": "2026-12-16",
+          "alpha": 37.99,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.6
         }
       ],
       "factors": {
@@ -4968,6 +5066,13 @@
         },
         {
           "date": "2026-12-15",
+          "alpha": 36.41,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.9
+        },
+        {
+          "date": "2026-12-16",
           "alpha": 36.41,
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
@@ -5299,6 +5404,13 @@
         },
         {
           "date": "2026-12-15",
+          "alpha": 20.34,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
+        },
+        {
+          "date": "2026-12-16",
           "alpha": 20.34,
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
@@ -5818,6 +5930,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.35
+        },
+        {
+          "date": "2026-12-16",
+          "alpha": 15.96,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
         }
       ],
       "factors": {
@@ -6139,6 +6258,13 @@
         },
         {
           "date": "2026-12-15",
+          "alpha": 14.86,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
+        },
+        {
+          "date": "2026-12-16",
           "alpha": 14.86,
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
@@ -6468,6 +6594,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.35
+        },
+        {
+          "date": "2026-12-16",
+          "alpha": 21.82,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
         }
       ],
       "factors": {
@@ -6793,6 +6926,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.35
+        },
+        {
+          "date": "2026-12-16",
+          "alpha": 15.22,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
         }
       ],
       "factors": {
@@ -7114,6 +7254,13 @@
         },
         {
           "date": "2026-12-15",
+          "alpha": 18.52,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
+        },
+        {
+          "date": "2026-12-16",
           "alpha": 18.52,
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
@@ -7960,6 +8107,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.6
+        },
+        {
+          "date": "2026-12-16",
+          "alpha": 63.28,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.6
         }
       ],
       "factors": {
@@ -8287,6 +8441,13 @@
         },
         {
           "date": "2026-12-15",
+          "alpha": 76.73,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.6
+        },
+        {
+          "date": "2026-12-16",
           "alpha": 76.73,
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
@@ -9105,8 +9266,8 @@
     },
     "classification_counts": {
       "power": 3,
-      "energy": 1,
-      "storage": 2
+      "storage": 2,
+      "energy": 1
     },
     "unverified_is_unknown": true
   },
@@ -9413,7 +9574,7 @@
   },
   "network": {
     "graph_version": "3.2-dated-multisector-graph",
-    "as_of": "2026-12-15",
+    "as_of": "2026-12-16",
     "verified_edges": [
       {
         "supplier": "FN",
@@ -11318,5 +11479,5 @@
       "method": "disclosed_customer_revenue_share_change_pp"
     }
   ],
-  "quant_source_fingerprint": "52b5681ccfa7cb5ff6514c9492ce2fb6a11774915aa5d091fbf50c7be0ea37af"
+  "quant_source_fingerprint": "85a5f0f60297a13149304ad72bb86d8096550b9b09196c5f92ce821c3a777132"
 }
