@@ -1,7 +1,7 @@
 {
   "schema_version": "1.6",
   "as_of": "2026-12-16",
-  "generated_at_utc": "2026-12-16T06:44:41.093793+00:00",
+  "generated_at_utc": "2026-12-16T09:57:02.336501+00:00",
   "universe": [
     "TSM",
     "AVGO",
@@ -49,9 +49,9 @@
     "cache_as_of": "2026-12-08"
   },
   "source_snapshot": {
-    "fingerprint": "85a5f0f60297a13149304ad72bb86d8096550b9b09196c5f92ce821c3a777132",
+    "fingerprint": "7e807cad96706780484d38a699dde750ee59908b7793c6659bca13c0b4a4f26e",
     "as_of": "2026-12-16",
-    "price_date": "2026-12-14",
+    "price_date": "2026-12-15",
     "model_version": "v3.2-40-multihop-proxy",
     "score_definition": "Official six-factor Alpha if complete; otherwise provisional six-factor score normalized by available weights. NOT Quant investability percentile."
   },
@@ -162,7 +162,7 @@
       "close": 72.75,
       "previous_close": 74.54,
       "coverage": 0.05,
-      "monitor_score": 55.38,
+      "monitor_score": 56.41,
       "price_date": "2026-12-14",
       "as_of": "2026-12-16"
     },
@@ -182,7 +182,7 @@
       "close": 408.5,
       "previous_close": 420.28,
       "coverage": 0.6,
-      "monitor_score": 26.67,
+      "monitor_score": 27.69,
       "price_date": "2026-12-14",
       "as_of": "2026-12-16"
     },
@@ -212,7 +212,7 @@
       "close": 148.35,
       "previous_close": 155.65,
       "coverage": 0.6,
-      "monitor_score": 26.67,
+      "monitor_score": 27.69,
       "price_date": "2026-12-14",
       "as_of": "2026-12-16"
     },
@@ -242,7 +242,7 @@
       "close": 61.0,
       "previous_close": 63.77,
       "coverage": 0.05,
-      "monitor_score": 36.41,
+      "monitor_score": 37.43,
       "price_date": "2026-12-14",
       "as_of": "2026-12-16"
     },
@@ -282,7 +282,7 @@
       "close": 297.27,
       "previous_close": 309.87,
       "coverage": 0.35,
-      "monitor_score": 27.18,
+      "monitor_score": 28.21,
       "price_date": "2026-12-14",
       "as_of": "2026-12-16"
     },
@@ -302,7 +302,7 @@
       "close": 135.3,
       "previous_close": 142.1,
       "coverage": 0.35,
-      "monitor_score": 58.97,
+      "monitor_score": 60.0,
       "price_date": "2026-12-14",
       "as_of": "2026-12-16"
     },
@@ -312,7 +312,7 @@
       "close": 1271.5699,
       "previous_close": 1313.11,
       "coverage": 0.35,
-      "monitor_score": 26.15,
+      "monitor_score": 27.18,
       "price_date": "2026-12-14",
       "as_of": "2026-12-16"
     },
@@ -332,7 +332,7 @@
       "close": 98.26,
       "previous_close": 100.38,
       "coverage": 0.05,
-      "monitor_score": 58.46,
+      "monitor_score": 59.48,
       "price_date": "2026-12-14",
       "as_of": "2026-12-16"
     },
@@ -352,7 +352,7 @@
       "close": 195.06,
       "previous_close": 198.93,
       "coverage": 0.05,
-      "monitor_score": 64.1,
+      "monitor_score": 65.13,
       "price_date": "2026-12-14",
       "as_of": "2026-12-16"
     },
@@ -362,7 +362,7 @@
       "close": 72.98,
       "previous_close": 76.67,
       "coverage": 0.05,
-      "monitor_score": 46.67,
+      "monitor_score": 47.69,
       "price_date": "2026-12-14",
       "as_of": "2026-12-16"
     },
@@ -402,18 +402,18 @@
       "close": 317.45,
       "previous_close": 320.37,
       "coverage": 0.05,
-      "monitor_score": 44.62,
+      "monitor_score": 45.64,
       "price_date": "2026-12-14",
       "as_of": "2026-12-16"
     },
     "HUBB": {
       "alpha": null,
       "provisional_alpha": null,
-      "close": 423.76,
-      "previous_close": 429.44,
+      "close": 411.92,
+      "previous_close": 423.76,
       "coverage": 0.05,
-      "monitor_score": 55.9,
-      "price_date": "2026-12-14",
+      "monitor_score": 43.59,
+      "price_date": "2026-12-15",
       "as_of": "2026-12-16"
     },
     "POWL": {
@@ -432,7 +432,7 @@
       "close": 703.58,
       "previous_close": 684.93,
       "coverage": 0.05,
-      "monitor_score": 36.41,
+      "monitor_score": 37.44,
       "price_date": "2026-12-14",
       "as_of": "2026-12-16"
     },
@@ -510,10 +510,10 @@
       {
         "ticker": "CLS",
         "sector": "Servers",
-        "research_score": 72.7376,
+        "research_score": 72.2248,
         "factor_scores": {
           "supply_alpha": 83.3333,
-          "monitor": 71.7949,
+          "monitor": 69.2308,
           "growth": 78.3784,
           "value": 88.8889,
           "size": 36.1111,
@@ -555,10 +555,10 @@
       {
         "ticker": "GLW",
         "sector": "Optics/network",
-        "research_score": 65.503,
+        "research_score": 65.7594,
         "factor_scores": {
           "supply_alpha": 100.0,
-          "monitor": 43.5897,
+          "monitor": 44.8718,
           "growth": 59.4595,
           "value": 47.2222,
           "size": 63.8889,
@@ -693,10 +693,10 @@
       {
         "ticker": "APH",
         "sector": "Optics/network",
-        "research_score": 57.6672,
+        "research_score": 58.0262,
         "factor_scores": {
           "supply_alpha": 45.8333,
-          "monitor": 61.5385,
+          "monitor": 64.1026,
           "growth": 91.8919,
           "value": 27.7778,
           "size": 77.7778,
@@ -972,10 +972,10 @@
       {
         "ticker": "ETN",
         "sector": "Infrastructure",
-        "research_score": 53.4739,
+        "research_score": 54.0124,
         "factor_scores": {
           "supply_alpha": 50.0,
-          "monitor": 52.5641,
+          "monitor": 56.4103,
           "growth": 43.2432,
           "value": 58.3333,
           "size": 66.6667,
@@ -1018,16 +1018,16 @@
         "candidate_rank": 12
       },
       {
-        "ticker": "HUBB",
-        "sector": "Infrastructure",
-        "research_score": 53.3276,
+        "ticker": "DELL",
+        "sector": "Servers",
+        "research_score": 53.5067,
         "factor_scores": {
           "supply_alpha": 50.0,
-          "monitor": 64.1026,
-          "growth": 27.027,
-          "value": 66.6667,
-          "size": 30.5556,
-          "risk": 100.0
+          "monitor": 50.0,
+          "growth": 54.0541,
+          "value": 91.6667,
+          "size": 83.3333,
+          "risk": 12.8205
         },
         "factor_provenance": {
           "supply_alpha": {
@@ -1066,16 +1066,16 @@
         "candidate_rank": 13
       },
       {
-        "ticker": "DELL",
-        "sector": "Servers",
-        "research_score": 53.1477,
+        "ticker": "VRT",
+        "sector": "Infrastructure",
+        "research_score": 53.1683,
         "factor_scores": {
           "supply_alpha": 50.0,
-          "monitor": 47.4359,
-          "growth": 54.0541,
-          "value": 91.6667,
-          "size": 83.3333,
-          "risk": 12.8205
+          "monitor": 61.5385,
+          "growth": 75.6757,
+          "value": 38.8889,
+          "size": 58.3333,
+          "risk": 33.3333
         },
         "factor_provenance": {
           "supply_alpha": {
@@ -1162,54 +1162,6 @@
         "candidate_rank": 15
       },
       {
-        "ticker": "VRT",
-        "sector": "Infrastructure",
-        "research_score": 52.8093,
-        "factor_scores": {
-          "supply_alpha": 50.0,
-          "monitor": 58.9744,
-          "growth": 75.6757,
-          "value": 38.8889,
-          "size": 58.3333,
-          "risk": 33.3333
-        },
-        "factor_provenance": {
-          "supply_alpha": {
-            "kind": "ESTIMATED_FACTOR_SCORE",
-            "method": "GLOBAL_MEDIAN",
-            "peer_count": 13,
-            "as_of": "2026-12-16",
-            "not_verified_fundamental": true
-          },
-          "monitor": {
-            "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-16"
-          },
-          "growth": {
-            "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-16"
-          },
-          "value": {
-            "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-16"
-          },
-          "size": {
-            "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-16"
-          },
-          "risk": {
-            "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-16"
-          }
-        },
-        "observed_factor_coverage": 0.7,
-        "estimated_factor_weight": 0.3,
-        "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
-        "source_rank_eligible": false,
-        "as_of": "2026-12-16",
-        "candidate_rank": 16
-      },
-      {
         "ticker": "COHR",
         "sector": "Optics/network",
         "research_score": 52.7616,
@@ -1255,15 +1207,15 @@
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": false,
         "as_of": "2026-12-16",
-        "candidate_rank": 17
+        "candidate_rank": 16
       },
       {
         "ticker": "POWL",
         "sector": "Infrastructure",
-        "research_score": 52.4807,
+        "research_score": 52.3012,
         "factor_scores": {
           "supply_alpha": 50.0,
-          "monitor": 74.359,
+          "monitor": 73.0769,
           "growth": 48.6486,
           "value": 61.1111,
           "size": 8.3333,
@@ -1303,7 +1255,7 @@
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": false,
         "as_of": "2026-12-16",
-        "candidate_rank": 18
+        "candidate_rank": 17
       },
       {
         "ticker": "HPE",
@@ -1351,15 +1303,15 @@
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": false,
         "as_of": "2026-12-16",
-        "candidate_rank": 19
+        "candidate_rank": 18
       },
       {
         "ticker": "CEG",
         "sector": "Infrastructure",
-        "research_score": 50.9047,
+        "research_score": 50.6482,
         "factor_scores": {
           "supply_alpha": 50.0,
-          "monitor": 8.9744,
+          "monitor": 7.6923,
           "growth": 62.1622,
           "value": 69.4444,
           "size": 61.1111,
@@ -1396,7 +1348,103 @@
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": true,
         "as_of": "2026-12-16",
+        "candidate_rank": 19
+      },
+      {
+        "ticker": "HUBB",
+        "sector": "Infrastructure",
+        "research_score": 50.6353,
+        "factor_scores": {
+          "supply_alpha": 50.0,
+          "monitor": 44.8718,
+          "growth": 27.027,
+          "value": 66.6667,
+          "size": 30.5556,
+          "risk": 100.0
+        },
+        "factor_provenance": {
+          "supply_alpha": {
+            "kind": "ESTIMATED_FACTOR_SCORE",
+            "method": "GLOBAL_MEDIAN",
+            "peer_count": 13,
+            "as_of": "2026-12-16",
+            "not_verified_fundamental": true
+          },
+          "monitor": {
+            "kind": "OBSERVED_FACTOR_SCORE",
+            "as_of": "2026-12-16"
+          },
+          "growth": {
+            "kind": "OBSERVED_FACTOR_SCORE",
+            "as_of": "2026-12-16"
+          },
+          "value": {
+            "kind": "OBSERVED_FACTOR_SCORE",
+            "as_of": "2026-12-16"
+          },
+          "size": {
+            "kind": "OBSERVED_FACTOR_SCORE",
+            "as_of": "2026-12-16"
+          },
+          "risk": {
+            "kind": "OBSERVED_FACTOR_SCORE",
+            "as_of": "2026-12-16"
+          }
+        },
+        "observed_factor_coverage": 0.7,
+        "estimated_factor_weight": 0.3,
+        "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
+        "source_rank_eligible": false,
+        "as_of": "2026-12-16",
         "candidate_rank": 20
+      },
+      {
+        "ticker": "KLAC",
+        "sector": "Semicap",
+        "research_score": 50.1279,
+        "factor_scores": {
+          "supply_alpha": 50.0,
+          "monitor": 73.0769,
+          "growth": 45.9459,
+          "value": 16.6667,
+          "size": 75.0,
+          "risk": 51.2821
+        },
+        "factor_provenance": {
+          "supply_alpha": {
+            "kind": "ESTIMATED_FACTOR_SCORE",
+            "method": "GLOBAL_MEDIAN",
+            "peer_count": 13,
+            "as_of": "2026-12-16",
+            "not_verified_fundamental": true
+          },
+          "monitor": {
+            "kind": "OBSERVED_FACTOR_SCORE",
+            "as_of": "2026-12-16"
+          },
+          "growth": {
+            "kind": "OBSERVED_FACTOR_SCORE",
+            "as_of": "2026-12-16"
+          },
+          "value": {
+            "kind": "OBSERVED_FACTOR_SCORE",
+            "as_of": "2026-12-16"
+          },
+          "size": {
+            "kind": "OBSERVED_FACTOR_SCORE",
+            "as_of": "2026-12-16"
+          },
+          "risk": {
+            "kind": "OBSERVED_FACTOR_SCORE",
+            "as_of": "2026-12-16"
+          }
+        },
+        "observed_factor_coverage": 0.7,
+        "estimated_factor_weight": 0.3,
+        "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
+        "source_rank_eligible": false,
+        "as_of": "2026-12-16",
+        "candidate_rank": 21
       },
       {
         "ticker": "AMD",
@@ -1441,7 +1489,7 @@
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": true,
         "as_of": "2026-12-16",
-        "candidate_rank": 21
+        "candidate_rank": 22
       },
       {
         "ticker": "MPWR",
@@ -1489,63 +1537,15 @@
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": false,
         "as_of": "2026-12-16",
-        "candidate_rank": 22
-      },
-      {
-        "ticker": "KLAC",
-        "sector": "Semicap",
-        "research_score": 49.5895,
-        "factor_scores": {
-          "supply_alpha": 50.0,
-          "monitor": 69.2308,
-          "growth": 45.9459,
-          "value": 16.6667,
-          "size": 75.0,
-          "risk": 51.2821
-        },
-        "factor_provenance": {
-          "supply_alpha": {
-            "kind": "ESTIMATED_FACTOR_SCORE",
-            "method": "GLOBAL_MEDIAN",
-            "peer_count": 13,
-            "as_of": "2026-12-16",
-            "not_verified_fundamental": true
-          },
-          "monitor": {
-            "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-16"
-          },
-          "growth": {
-            "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-16"
-          },
-          "value": {
-            "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-16"
-          },
-          "size": {
-            "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-16"
-          },
-          "risk": {
-            "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-16"
-          }
-        },
-        "observed_factor_coverage": 0.7,
-        "estimated_factor_weight": 0.3,
-        "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
-        "source_rank_eligible": false,
-        "as_of": "2026-12-16",
         "candidate_rank": 23
       },
       {
         "ticker": "GEV",
         "sector": "Infrastructure",
-        "research_score": 48.6712,
+        "research_score": 48.8507,
         "factor_scores": {
           "supply_alpha": 50.0,
-          "monitor": 32.0513,
+          "monitor": 33.3333,
           "growth": 37.8378,
           "value": 52.7778,
           "size": 80.5556,
@@ -1590,10 +1590,10 @@
       {
         "ticker": "ASML",
         "sector": "Semicap",
-        "research_score": 47.3708,
+        "research_score": 47.4477,
         "factor_scores": {
           "supply_alpha": 50.0,
-          "monitor": 8.9744,
+          "monitor": 10.2564,
           "growth": 37.1621,
           "value": 40.2778,
           "size": 34.7222,
@@ -1647,10 +1647,10 @@
       {
         "ticker": "STM",
         "sector": "AI compute",
-        "research_score": 46.9503,
+        "research_score": 47.3606,
         "factor_scores": {
           "supply_alpha": 66.6667,
-          "monitor": 47.4359,
+          "monitor": 50.0,
           "growth": 5.4054,
           "value": 47.2222,
           "size": 52.7778,
@@ -1944,10 +1944,10 @@
       {
         "ticker": "ENTG",
         "sector": "Semicap",
-        "research_score": 43.0087,
+        "research_score": 43.1882,
         "factor_scores": {
           "supply_alpha": 50.0,
-          "monitor": 52.5641,
+          "monitor": 53.8462,
           "growth": 18.9189,
           "value": 41.6667,
           "size": 27.7778,
@@ -2086,6 +2086,54 @@
         "candidate_rank": 34
       },
       {
+        "ticker": "FORM",
+        "sector": "Semicap",
+        "research_score": 41.118,
+        "factor_scores": {
+          "supply_alpha": 50.0,
+          "monitor": 58.9744,
+          "growth": 24.3243,
+          "value": 30.5556,
+          "size": 11.1111,
+          "risk": 5.1282
+        },
+        "factor_provenance": {
+          "supply_alpha": {
+            "kind": "ESTIMATED_FACTOR_SCORE",
+            "method": "GLOBAL_MEDIAN",
+            "peer_count": 13,
+            "as_of": "2026-12-16",
+            "not_verified_fundamental": true
+          },
+          "monitor": {
+            "kind": "OBSERVED_FACTOR_SCORE",
+            "as_of": "2026-12-16"
+          },
+          "growth": {
+            "kind": "OBSERVED_FACTOR_SCORE",
+            "as_of": "2026-12-16"
+          },
+          "value": {
+            "kind": "OBSERVED_FACTOR_SCORE",
+            "as_of": "2026-12-16"
+          },
+          "size": {
+            "kind": "OBSERVED_FACTOR_SCORE",
+            "as_of": "2026-12-16"
+          },
+          "risk": {
+            "kind": "OBSERVED_FACTOR_SCORE",
+            "as_of": "2026-12-16"
+          }
+        },
+        "observed_factor_coverage": 0.7,
+        "estimated_factor_weight": 0.3,
+        "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
+        "source_rank_eligible": false,
+        "as_of": "2026-12-16",
+        "candidate_rank": 35
+      },
+      {
         "ticker": "AMAT",
         "sector": "Semicap",
         "research_score": 41.0297,
@@ -2131,15 +2179,15 @@
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": false,
         "as_of": "2026-12-16",
-        "candidate_rank": 35
+        "candidate_rank": 36
       },
       {
         "ticker": "ON",
         "sector": "AI compute",
-        "research_score": 40.9777,
+        "research_score": 40.7983,
         "factor_scores": {
           "supply_alpha": 41.6667,
-          "monitor": 32.0513,
+          "monitor": 30.7692,
           "growth": 2.7027,
           "value": 63.8889,
           "size": 33.3333,
@@ -2150,54 +2198,6 @@
             "kind": "ESTIMATED_FACTOR_SCORE",
             "method": "SECTOR_MEDIAN",
             "peer_count": 7,
-            "as_of": "2026-12-16",
-            "not_verified_fundamental": true
-          },
-          "monitor": {
-            "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-16"
-          },
-          "growth": {
-            "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-16"
-          },
-          "value": {
-            "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-16"
-          },
-          "size": {
-            "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-16"
-          },
-          "risk": {
-            "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-16"
-          }
-        },
-        "observed_factor_coverage": 0.7,
-        "estimated_factor_weight": 0.3,
-        "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
-        "source_rank_eligible": false,
-        "as_of": "2026-12-16",
-        "candidate_rank": 36
-      },
-      {
-        "ticker": "FORM",
-        "sector": "Semicap",
-        "research_score": 40.759,
-        "factor_scores": {
-          "supply_alpha": 50.0,
-          "monitor": 56.4103,
-          "growth": 24.3243,
-          "value": 30.5556,
-          "size": 11.1111,
-          "risk": 5.1282
-        },
-        "factor_provenance": {
-          "supply_alpha": {
-            "kind": "ESTIMATED_FACTOR_SCORE",
-            "method": "GLOBAL_MEDIAN",
-            "peer_count": 13,
             "as_of": "2026-12-16",
             "not_verified_fundamental": true
           },
@@ -3275,12 +3275,12 @@
       },
       {
         "ticker": "CLS",
-        "investability_score": 72.74,
+        "investability_score": 72.22,
         "rank_eligible": true,
         "factor_coverage": 1.0,
         "component_scores": {
           "supply_alpha": 83.3333,
-          "monitor": 71.7949,
+          "monitor": 69.2308,
           "growth": 78.3784,
           "value": 88.8889,
           "size": 36.1111,
@@ -3310,12 +3310,12 @@
       },
       {
         "ticker": "GLW",
-        "investability_score": 65.5,
+        "investability_score": 65.76,
         "rank_eligible": true,
         "factor_coverage": 1.0,
         "component_scores": {
           "supply_alpha": 100.0,
-          "monitor": 43.5897,
+          "monitor": 44.8718,
           "growth": 59.4595,
           "value": 47.2222,
           "size": 63.8889,
@@ -3485,12 +3485,12 @@
       },
       {
         "ticker": "CEG",
-        "investability_score": 50.9,
+        "investability_score": 50.65,
         "rank_eligible": true,
         "factor_coverage": 1.0,
         "component_scores": {
           "supply_alpha": 50.0,
-          "monitor": 8.9744,
+          "monitor": 7.6923,
           "growth": 62.1622,
           "value": 69.4444,
           "size": 61.1111,
@@ -3555,12 +3555,12 @@
       },
       {
         "ticker": "STM",
-        "investability_score": 45.58,
+        "investability_score": 46.22,
         "rank_eligible": true,
         "factor_coverage": 0.8,
         "component_scores": {
           "supply_alpha": 66.6667,
-          "monitor": 47.4359,
+          "monitor": 50.0,
           "growth": 5.4054,
           "value": null,
           "size": null,
@@ -3768,7 +3768,7 @@
         "factor_coverage": 0.7,
         "component_scores": {
           "supply_alpha": null,
-          "monitor": 61.5385,
+          "monitor": 64.1026,
           "growth": 91.8919,
           "value": 27.7778,
           "size": 77.7778,
@@ -3802,7 +3802,7 @@
         "factor_coverage": 0.3,
         "component_scores": {
           "supply_alpha": null,
-          "monitor": 8.9744,
+          "monitor": 10.2564,
           "growth": null,
           "value": null,
           "size": null,
@@ -3870,7 +3870,7 @@
         "factor_coverage": 0.7,
         "component_scores": {
           "supply_alpha": null,
-          "monitor": 47.4359,
+          "monitor": 50.0,
           "growth": 54.0541,
           "value": 91.6667,
           "size": 83.3333,
@@ -3904,7 +3904,7 @@
         "factor_coverage": 0.7,
         "component_scores": {
           "supply_alpha": null,
-          "monitor": 52.5641,
+          "monitor": 53.8462,
           "growth": 18.9189,
           "value": 41.6667,
           "size": 27.7778,
@@ -3938,7 +3938,7 @@
         "factor_coverage": 0.7,
         "component_scores": {
           "supply_alpha": null,
-          "monitor": 52.5641,
+          "monitor": 56.4103,
           "growth": 43.2432,
           "value": 58.3333,
           "size": 66.6667,
@@ -3972,7 +3972,7 @@
         "factor_coverage": 0.7,
         "component_scores": {
           "supply_alpha": null,
-          "monitor": 56.4103,
+          "monitor": 58.9744,
           "growth": 24.3243,
           "value": 30.5556,
           "size": 11.1111,
@@ -4006,7 +4006,7 @@
         "factor_coverage": 0.7,
         "component_scores": {
           "supply_alpha": null,
-          "monitor": 32.0513,
+          "monitor": 33.3333,
           "growth": 37.8378,
           "value": 52.7778,
           "size": 80.5556,
@@ -4074,7 +4074,7 @@
         "factor_coverage": 0.7,
         "component_scores": {
           "supply_alpha": null,
-          "monitor": 64.1026,
+          "monitor": 44.8718,
           "growth": 27.027,
           "value": 66.66669999999999,
           "size": 30.5556,
@@ -4088,14 +4088,14 @@
           "size": 0.05,
           "risk": 0.1
         },
-        "market_cap_proxy_usd": 22389374432,
-        "price_to_sales_proxy": 3.831,
+        "market_cap_proxy_usd": 21763807617,
+        "price_to_sales_proxy": 3.724,
         "revenue_fy_usd": 5844600000.0,
         "revenue_growth_yoy": 0.03839388824731271,
         "revenue_filed": "2026-02-12",
         "revenue_fy_end": "2025-12-31",
         "shares_filed": "2026-10-28",
-        "price_date": "2026-12-14",
+        "price_date": "2026-12-15",
         "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/HUBB?range=6y&interval=1d",
         "fundamental_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000048898.json",
         "adr_caution": false,
@@ -4108,7 +4108,7 @@
         "factor_coverage": 0.7,
         "component_scores": {
           "supply_alpha": null,
-          "monitor": 69.2308,
+          "monitor": 73.0769,
           "growth": 45.9459,
           "value": 16.666700000000006,
           "size": 75.0,
@@ -4380,7 +4380,7 @@
         "factor_coverage": 0.7,
         "component_scores": {
           "supply_alpha": null,
-          "monitor": 32.0513,
+          "monitor": 30.7692,
           "growth": 2.7027,
           "value": 63.8889,
           "size": 33.3333,
@@ -4448,7 +4448,7 @@
         "factor_coverage": 0.7,
         "component_scores": {
           "supply_alpha": null,
-          "monitor": 74.359,
+          "monitor": 73.0769,
           "growth": 48.6486,
           "value": 61.1111,
           "size": 8.3333,
@@ -4584,7 +4584,7 @@
         "factor_coverage": 0.7,
         "component_scores": {
           "supply_alpha": null,
-          "monitor": 58.9744,
+          "monitor": 61.5385,
           "growth": 75.6757,
           "value": 38.8889,
           "size": 58.3333,
@@ -122719,7 +122719,7 @@
     "strategy_id": "LEGACY_8_NAME_SCREEN_ARCHIVED",
     "display_in_active_portfolio": false,
     "signal_as_of": "2026-12-16",
-    "signal_last_completed_price_date": "2026-12-14",
+    "signal_last_completed_price_date": "2026-12-15",
     "first_eligible_execution": "next completed US session close after signal snapshot; not a filled order",
     "rebalancing": "ARCHIVED reference only; never executable",
     "one_way_assumed_fee_bps": 10,
