@@ -4,7 +4,7 @@
   "previous_price_date": "2026-12-17",
   "mode": "partial",
   "model_version": "v3.2-40-multihop-proxy",
-  "retrieved_at_utc": "2026-12-19T17:46:52.407747+00:00",
+  "retrieved_at_utc": "2026-12-20T01:19:01.674775+00:00",
   "suppliers": [
     {
       "ticker": "TSM",
@@ -353,7 +353,7 @@
       "alpha": null,
       "provisional_alpha": 37.63,
       "previous_alpha": null,
-      "previous_provisional_alpha": 32.88,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -712,7 +712,7 @@
       "alpha": null,
       "provisional_alpha": 57.44,
       "previous_alpha": null,
-      "previous_provisional_alpha": 58.37,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -1074,7 +1074,7 @@
       "alpha": null,
       "provisional_alpha": 65.97,
       "previous_alpha": null,
-      "previous_provisional_alpha": 66.06,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -1425,7 +1425,7 @@
       "alpha": null,
       "provisional_alpha": 49.35,
       "previous_alpha": null,
-      "previous_provisional_alpha": 43.51,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -1776,7 +1776,7 @@
       "alpha": null,
       "provisional_alpha": 48.99,
       "previous_alpha": null,
-      "previous_provisional_alpha": 43.14,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -2136,7 +2136,7 @@
       "alpha": null,
       "provisional_alpha": 40.57,
       "previous_alpha": null,
-      "previous_provisional_alpha": 40.71,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -2491,7 +2491,7 @@
       "alpha": null,
       "provisional_alpha": 78.86,
       "previous_alpha": null,
-      "previous_provisional_alpha": 80.14,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -2850,7 +2850,7 @@
       "alpha": null,
       "provisional_alpha": 73.31,
       "previous_alpha": null,
-      "previous_provisional_alpha": 73.74,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -3201,7 +3201,7 @@
       "alpha": null,
       "provisional_alpha": 46.79,
       "previous_alpha": null,
-      "previous_provisional_alpha": 42.41,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -3656,7 +3656,7 @@
       "alpha": null,
       "provisional_alpha": 68.36,
       "previous_alpha": null,
-      "previous_provisional_alpha": 67.61,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -4015,7 +4015,7 @@
       "alpha": null,
       "provisional_alpha": 74.44,
       "previous_alpha": null,
-      "previous_provisional_alpha": 73.94,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -4374,7 +4374,7 @@
       "alpha": null,
       "provisional_alpha": 67.94,
       "previous_alpha": null,
-      "previous_provisional_alpha": 67.52,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -4733,7 +4733,7 @@
       "alpha": null,
       "provisional_alpha": 36.6,
       "previous_alpha": null,
-      "previous_provisional_alpha": 44.17,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -5088,7 +5088,7 @@
       "alpha": null,
       "provisional_alpha": 19.96,
       "previous_alpha": null,
-      "previous_provisional_alpha": 33.03,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -5447,7 +5447,7 @@
       "alpha": null,
       "provisional_alpha": 26.38,
       "previous_alpha": null,
-      "previous_provisional_alpha": 31.96,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -5802,7 +5802,7 @@
       "alpha": null,
       "provisional_alpha": 24.72,
       "previous_alpha": null,
-      "previous_provisional_alpha": 18.87,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -6343,7 +6343,7 @@
       "alpha": null,
       "provisional_alpha": 19.6,
       "previous_alpha": null,
-      "previous_provisional_alpha": 12.66,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -6696,7 +6696,7 @@
       "alpha": null,
       "provisional_alpha": 19.24,
       "previous_alpha": null,
-      "previous_provisional_alpha": 13.39,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -7049,7 +7049,7 @@
       "alpha": null,
       "provisional_alpha": 25.1,
       "previous_alpha": null,
-      "previous_provisional_alpha": 20.35,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -7402,7 +7402,7 @@
       "alpha": null,
       "provisional_alpha": 26.2,
       "previous_alpha": null,
-      "previous_provisional_alpha": 16.69,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -7755,7 +7755,7 @@
       "alpha": null,
       "provisional_alpha": 18.51,
       "previous_alpha": null,
-      "previous_provisional_alpha": 14.49,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -8631,7 +8631,7 @@
       "alpha": null,
       "provisional_alpha": 74.95,
       "previous_alpha": null,
-      "previous_provisional_alpha": 70.82,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -8986,7 +8986,7 @@
       "alpha": null,
       "provisional_alpha": 78.23,
       "previous_alpha": null,
-      "previous_provisional_alpha": 77.16,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     }
@@ -9740,9 +9740,9 @@
       "quantities": "unknown_without_primary_source"
     },
     "classification_counts": {
-      "energy": 1,
+      "power": 3,
       "storage": 2,
-      "power": 3
+      "energy": 1
     },
     "unverified_is_unknown": true
   },
