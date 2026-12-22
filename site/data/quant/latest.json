@@ -1,7 +1,7 @@
 {
   "schema_version": "1.6",
   "as_of": "2026-12-21",
-  "generated_at_utc": "2026-12-21T21:47:36.850019+00:00",
+  "generated_at_utc": "2026-12-22T03:28:30.284505+00:00",
   "universe": [
     "TSM",
     "AVGO",
@@ -122806,8 +122806,8 @@
         "exposure": 1.0
       }
     ],
-    "latest_vix_close": 17.39,
-    "latest_vix_date": "2026-12-18",
+    "latest_vix_close": 17.0,
+    "latest_vix_date": "2026-12-21",
     "source": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
     "source_provider": "Cboe VIX daily close",
     "fetch_error": null,
