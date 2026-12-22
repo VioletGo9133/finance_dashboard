@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "price_date": "2026-12-21",
   "previous_price_date": "2026-12-18",
   "mode": "partial",
   "model_version": "v3.2-40-multihop-proxy",
-  "retrieved_at_utc": "2026-12-22T03:28:15.044646+00:00",
+  "retrieved_at_utc": "2026-12-22T20:00:59.327891+00:00",
   "suppliers": [
     {
       "ticker": "TSM",
@@ -316,6 +316,13 @@
         },
         {
           "date": "2026-12-21",
+          "alpha": 52.0,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
+        },
+        {
+          "date": "2026-12-22",
           "alpha": 52.0,
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
@@ -681,6 +688,13 @@
         },
         {
           "date": "2026-12-21",
+          "alpha": 45.8,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.6
+        },
+        {
+          "date": "2026-12-22",
           "alpha": 45.8,
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
@@ -1054,6 +1068,13 @@
         },
         {
           "date": "2026-12-21",
+          "alpha": 58.3,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.9
+        },
+        {
+          "date": "2026-12-22",
           "alpha": 58.3,
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
@@ -1434,6 +1455,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.35
+        },
+        {
+          "date": "2026-12-22",
+          "alpha": 62.99,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
         }
       ],
       "factors": {
@@ -1799,6 +1827,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.35
+        },
+        {
+          "date": "2026-12-22",
+          "alpha": 62.62,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
         }
       ],
       "factors": {
@@ -2160,6 +2195,13 @@
         },
         {
           "date": "2026-12-21",
+          "alpha": 34.41,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.9
+        },
+        {
+          "date": "2026-12-22",
           "alpha": 34.41,
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
@@ -2538,6 +2580,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.6
+        },
+        {
+          "date": "2026-12-22",
+          "alpha": 79.29,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.6
         }
       ],
       "factors": {
@@ -2903,6 +2952,13 @@
         },
         {
           "date": "2026-12-21",
+          "alpha": 76.31,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.6
+        },
+        {
+          "date": "2026-12-22",
           "alpha": 76.31,
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
@@ -3276,6 +3332,13 @@
         },
         {
           "date": "2026-12-21",
+          "alpha": 60.42,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
+        },
+        {
+          "date": "2026-12-22",
           "alpha": 60.42,
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
@@ -3739,6 +3802,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.9
+        },
+        {
+          "date": "2026-12-22",
+          "alpha": 60.74,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.9
         }
       ],
       "factors": {
@@ -4110,6 +4180,13 @@
         },
         {
           "date": "2026-12-21",
+          "alpha": 62.29,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.6
+        },
+        {
+          "date": "2026-12-22",
           "alpha": 62.29,
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
@@ -4487,6 +4564,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.6
+        },
+        {
+          "date": "2026-12-22",
+          "alpha": 54.8,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.6
         }
       ],
       "factors": {
@@ -4856,6 +4940,13 @@
         },
         {
           "date": "2026-12-21",
+          "alpha": 36.88,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.9
+        },
+        {
+          "date": "2026-12-22",
           "alpha": 36.88,
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
@@ -5233,6 +5324,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.6
+        },
+        {
+          "date": "2026-12-22",
+          "alpha": 19.11,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.6
         }
       ],
       "factors": {
@@ -5598,6 +5696,13 @@
         },
         {
           "date": "2026-12-21",
+          "alpha": 26.66,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.9
+        },
+        {
+          "date": "2026-12-22",
           "alpha": 26.66,
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
@@ -5971,6 +6076,13 @@
         },
         {
           "date": "2026-12-21",
+          "alpha": 37.99,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
+        },
+        {
+          "date": "2026-12-22",
           "alpha": 37.99,
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
@@ -6532,6 +6644,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.35
+        },
+        {
+          "date": "2026-12-22",
+          "alpha": 32.88,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
         }
       ],
       "factors": {
@@ -6895,6 +7014,13 @@
         },
         {
           "date": "2026-12-21",
+          "alpha": 32.51,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
+        },
+        {
+          "date": "2026-12-22",
           "alpha": 32.51,
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
@@ -7266,6 +7392,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.35
+        },
+        {
+          "date": "2026-12-22",
+          "alpha": 35.81,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
         }
       ],
       "factors": {
@@ -7633,6 +7766,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.35
+        },
+        {
+          "date": "2026-12-22",
+          "alpha": 38.0,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
         }
       ],
       "factors": {
@@ -7996,6 +8136,13 @@
         },
         {
           "date": "2026-12-21",
+          "alpha": 33.24,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
+        },
+        {
+          "date": "2026-12-22",
           "alpha": 33.24,
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
@@ -8884,6 +9031,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.6
+        },
+        {
+          "date": "2026-12-22",
+          "alpha": 65.15,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.6
         }
       ],
       "factors": {
@@ -9253,6 +9407,13 @@
         },
         {
           "date": "2026-12-21",
+          "alpha": 78.87,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.6
+        },
+        {
+          "date": "2026-12-22",
           "alpha": 78.87,
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
@@ -9693,6 +9854,102 @@
   ],
   "policy_candidates": [
     {
+      "date": "2026-12-22",
+      "title": "Additions and Revisions to the Entity List",
+      "source": "https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction",
+      "source": "https://www.federalregister.gov/documents/2026/12/22/2026-26073/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Reexport Retransfer Exemption and General Licenses",
+      "source": "https://www.federalregister.gov/documents/2026/12/22/2026-26072/reexport-retransfer-exemption-and-general-licenses",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to Sea Ice Road and Trail Construction, Use, and Maintenance Activities Along the Beaufort Sea Coast in Alaska",
+      "source": "https://www.federalregister.gov/documents/2026/12/22/2026-26056/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-sea",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Designation of Sayari Dataset Into Do Not Pay Working System",
+      "source": "https://www.federalregister.gov/documents/2026/12/22/2026-26033/designation-of-sayari-dataset-into-do-not-pay-working-system",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Safety Management Safety Data, Designating Certain Safety Management System (SMS) Related Reports, Data, and Information Protected From Public Disclosure When Voluntarily Submitted to FAA",
+      "source": "https://www.federalregister.gov/documents/2026/12/22/2026-26084/safety-management-safety-data-designating-certain-safety-management-system-sms-related-reports-data",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Agency Information Collection Activities: Submission for OMB Review; Comment Request",
+      "source": "https://www.federalregister.gov/documents/2026/12/22/2026-26078/agency-information-collection-activities-submission-for-omb-review-comment-request",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Revisions to the Safety and Environmental Management Systems Regulations",
+      "source": "https://www.federalregister.gov/documents/2026/12/22/2026-26076/revisions-to-the-safety-and-environmental-management-systems-regulations",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Reducing Bureaucracy and Burden in the Child Care and Development Fund (CCDF)",
+      "source": "https://www.federalregister.gov/documents/2026/12/22/2026-26074/reducing-bureaucracy-and-burden-in-the-child-care-and-development-fund-ccdf",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Clinical Trial Enrollment Action Plans for Clinical Studies",
+      "source": "https://www.federalregister.gov/documents/2026/12/22/2026-26069/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Fisheries of the Gulf of America; Southeast Data, Assessment, and Review; Public Meeting",
+      "source": "https://www.federalregister.gov/documents/2026/12/22/2026-26054/fisheries-of-the-gulf-of-america-southeast-data-assessment-and-review-public-meeting",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Fisheries of the Caribbean; Southeast Data, Assessment, and Review; Public Meeting",
+      "source": "https://www.federalregister.gov/documents/2026/12/22/2026-26052/fisheries-of-the-caribbean-southeast-data-assessment-and-review-public-meeting",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Intent To Request Extension From OMB of One Current Public Collection of Information: REAL ID: Minimum Standards for Driver's Licenses and Identification Cards Acceptable by Federal Agencies for Official Purposes",
+      "source": "https://www.federalregister.gov/documents/2026/12/22/2026-26043/intent-to-request-extension-from-omb-of-one-current-public-collection-of-information-real-id-minimum",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Radiological Devices Panel of the Medical Devices Advisory Committee; Notice of Meeting; Establishment of a Public Docket; Request for Comments-WRClear Device Sponsored By Whiterabbit.ai",
+      "source": "https://www.federalregister.gov/documents/2026/12/22/2026-26039/radiological-devices-panel-of-the-medical-devices-advisory-committee-notice-of-meeting-establishment",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Advancing Consumer Choice Through Early, Efficient Sponsor Support Pilot Meeting Program; Pilot Program Announcement",
+      "source": "https://www.federalregister.gov/documents/2026/12/22/2026-26038/advancing-consumer-choice-through-early-efficient-sponsor-support-pilot-meeting-program-pilot",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Informative Bayesian Methods in Pediatric Clinical Trials; Draft Guidance for Industry; Availability",
+      "source": "https://www.federalregister.gov/documents/2026/12/22/2026-26036/informative-bayesian-methods-in-pediatric-clinical-trials-draft-guidance-for-industry-availability",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
       "date": "2026-12-21",
       "title": "Certain Wireless Communication Devices and Components Thereof; Notice of a Commission Determination to Review in Part a Final Initial Determination Finding No Violation; Commission Final Determination Finding No Violation of Section 337; Termination of the Investigation",
       "source": "https://www.federalregister.gov/documents/2026/12/21/2026-25957/certain-wireless-communication-devices-and-components-thereof-notice-of-a-commission-determination",
@@ -9729,66 +9986,6 @@
       "status": "UNREVIEWED policy candidate; excluded from factor scores"
     },
     {
-      "date": "2026-12-21",
-      "title": "1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz)",
-      "source": "https://www.federalregister.gov/documents/2026/12/21/2026-25976/1675-mhz-and-2020-mhz-auction-1675-1695-mhz-and-2020-2025-mhz",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "Unleashing Licensed Spectrum for Direct-to-Device; Single Network Future: Supplemental Coverage From Space",
-      "source": "https://www.federalregister.gov/documents/2026/12/21/2026-25973/unleashing-licensed-spectrum-for-direct-to-device-single-network-future-supplemental-coverage-from",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products",
-      "source": "https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "Establishment and Amendment of United States Area Navigation Routes T-356, T-358, T-398, and T-582; Eastern United States",
-      "source": "https://www.federalregister.gov/documents/2026/12/21/2026-25955/establishment-and-amendment-of-united-states-area-navigation-routes-t-356-t-358-t-398-and-t-582",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "Agency Information Collection Activities: Submission for OMB Review; Comment Request",
-      "source": "https://www.federalregister.gov/documents/2026/12/21/2026-25950/agency-information-collection-activities-submission-for-omb-review-comment-request",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "Notice of an Extension of a Currently Approved Information Collection: OMB No.: 0575-0043, Self-Help Technical Assistance Grants",
-      "source": "https://www.federalregister.gov/documents/2026/12/21/2026-25946/notice-of-an-extension-of-a-currently-approved-information-collection-omb-no-0575-0043-self-help",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "Medical Devices; Hematology and Pathology Devices; Classification of the ADAMTS13 (A Disintegrin and Metalloprotease With Thrombospondin Type 1 Motif, Member 13) Activity Test System",
-      "source": "https://www.federalregister.gov/documents/2026/12/21/2026-25943/medical-devices-hematology-and-pathology-devices-classification-of-the-adamts13-a-disintegrin-and",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "Determination That ADLARITY (Donepezil Hydrochloride) Transdermal System, 5 Milligrams/Day and 10 Milligrams/Day, Were Not Withdrawn From Sale for Reasons of Safety or Effectiveness",
-      "source": "https://www.federalregister.gov/documents/2026/12/21/2026-25923/determination-that-adlarity-donepezil-hydrochloride-transdermal-system-5-milligramsday-and-10",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "Fisheries of the South Atlantic; Southeast Data, Assessment, and Review; Public Meeting",
-      "source": "https://www.federalregister.gov/documents/2026/12/21/2026-25921/fisheries-of-the-south-atlantic-southeast-data-assessment-and-review-public-meeting",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing",
-      "source": "https://www.federalregister.gov/documents/2026/12/21/2026-25906/revisions-to-occupational-radiation-protection-requirements-to-support-reform-of-nuclear-reactor",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
       "date": "2026-12-18",
       "title": "Self-Regulatory Organizations; Cboe EDGX Exchange, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the Short Term Option Series Program",
       "source": "https://www.federalregister.gov/documents/2026/12/18/2026-25767/self-regulatory-organizations-cboe-edgx-exchange-inc-notice-of-filing-and-immediate-effectiveness-of",
@@ -9813,33 +10010,9 @@
       "status": "UNREVIEWED policy candidate; excluded from factor scores"
     },
     {
-      "date": "2026-12-17",
-      "title": "Agency Information Collection Activities; Declaration for Importation or Exportation of Fish or Wildlife",
-      "source": "https://www.federalregister.gov/documents/2026/12/17/2026-25672/agency-information-collection-activities-declaration-for-importation-or-exportation-of-fish-or",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Notice of Request for Revision to and Extension of Approval of an Information Collection; Imported Seeds and Screenings",
-      "source": "https://www.federalregister.gov/documents/2026/12/17/2026-25637/notice-of-request-for-revision-to-and-extension-of-approval-of-an-information-collection-imported",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
       "date": "2026-12-16",
       "title": "Self-Regulatory Organizations; The Nasdaq Stock Market LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Equity 7, Section 118(a) and Section 118(j) To Conform the List of Dates Excluded From the Calculation of Consolidated Volume",
       "source": "https://www.federalregister.gov/documents/2026/12/16/2026-25546/self-regulatory-organizations-the-nasdaq-stock-market-llc-notice-of-filing-and-immediate",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Privacy Act of 1974; System of Records",
-      "source": "https://www.federalregister.gov/documents/2026/12/16/2026-25557/privacy-act-of-1974-system-of-records",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Notice of Request for Public Comments on Section 232 National Security Investigation of Imports of Batteries and Their Derivatives",
-      "source": "https://www.federalregister.gov/documents/2026/12/16/2026-25552/notice-of-request-for-public-comments-on-section-232-national-security-investigation-of-imports-of",
       "status": "UNREVIEWED policy candidate; excluded from factor scores"
     },
     {
@@ -9858,18 +10031,6 @@
       "date": "2026-12-15",
       "title": "Self-Regulatory Organizations; Nasdaq PHLX LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Equity 7, Section 3(a)(1) To Conform the List of Dates Excluded From the Calculation of Consolidated Volume",
       "source": "https://www.federalregister.gov/documents/2026/12/15/2026-25423/self-regulatory-organizations-nasdaq-phlx-llc-notice-of-filing-and-immediate-effectiveness-of",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "Self-Regulatory Organizations; Nasdaq Texas LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Equity 7, Section 118(a) To Conform the List of Dates Excluded From the Calculation of Consolidated Volume",
-      "source": "https://www.federalregister.gov/documents/2026/12/15/2026-25420/self-regulatory-organizations-nasdaq-texas-llc-notice-of-filing-and-immediate-effectiveness-of",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for UAS Under Proclamation 11055",
-      "source": "https://www.federalregister.gov/documents/2026/12/15/2026-25491/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for-uas",
       "status": "UNREVIEWED policy candidate; excluded from factor scores"
     }
   ],
@@ -10371,7 +10532,7 @@
   },
   "network": {
     "graph_version": "3.2-dated-multisector-graph",
-    "as_of": "2026-12-21",
+    "as_of": "2026-12-22",
     "verified_edges": [
       {
         "supplier": "FN",
@@ -12276,5 +12437,5 @@
       "method": "disclosed_customer_revenue_share_change_pp"
     }
   ],
-  "quant_source_fingerprint": "aae29efb74a06db4461ac071f3115e68f8f33488be2d0641221f1cf8a3737c0f"
+  "quant_source_fingerprint": "ae50c161bcdd5eb5647c2a426781846002b235c3b013603993653e58fdd119f0"
 }
