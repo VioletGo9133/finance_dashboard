@@ -1,10 +1,10 @@
 {
   "as_of": "2026-12-22",
-  "price_date": "2026-12-21",
-  "previous_price_date": "2026-12-18",
+  "price_date": "2026-12-22",
+  "previous_price_date": "2026-12-21",
   "mode": "partial",
   "model_version": "v3.2-40-multihop-proxy",
-  "retrieved_at_utc": "2026-12-22T20:00:59.327891+00:00",
+  "retrieved_at_utc": "2026-12-23T02:46:11.743412+00:00",
   "suppliers": [
     {
       "ticker": "TSM",
@@ -5000,7 +5000,7 @@
       "indirect_clients": 0,
       "paths": 1,
       "third_hop_clients": 0,
-      "monitor_score": 11.28,
+      "monitor_score": 10.25,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.9,
       "alpha": null,
@@ -8601,10 +8601,10 @@
         "residual_momentum": "Peer rank of 20-session return minus 60-session beta x XLK return, closing-price data",
         "policy": "N/A: dated policy filings found, but comparable firm-level signed exposure is not confirmed."
       },
-      "close": 440.11,
-      "previous_close": 435.4,
-      "price_date": "2026-12-21",
-      "previous_price_date": "2026-12-18",
+      "close": 432.31,
+      "previous_close": 440.11,
+      "price_date": "2026-12-22",
+      "previous_price_date": "2026-12-21",
       "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/HUBB?range=6y&interval=1d",
       "price_provider": "Yahoo chart",
       "price_fresh": true,
@@ -8613,7 +8613,7 @@
       "indirect_clients": 0,
       "paths": 0,
       "third_hop_clients": 0,
-      "monitor_score": 33.33,
+      "monitor_score": 34.36,
       "monitor_method": "PRICE ONLY: 60% sector-adjusted 20-day residual rank + 40% five-session price-return rank; NOT M7 supply Alpha",
       "coverage": 0.05,
       "alpha": null,
@@ -10223,9 +10223,9 @@
       "quantities": "unknown_without_primary_source"
     },
     "classification_counts": {
+      "power": 3,
       "energy": 1,
-      "storage": 2,
-      "power": 3
+      "storage": 2
     },
     "unverified_is_unknown": true
   },
@@ -12437,5 +12437,5 @@
       "method": "disclosed_customer_revenue_share_change_pp"
     }
   ],
-  "quant_source_fingerprint": "ae50c161bcdd5eb5647c2a426781846002b235c3b013603993653e58fdd119f0"
+  "quant_source_fingerprint": "28317d1b476d1817bda103811a4199050dd56a353edc89c1403bd01b115adf59"
 }

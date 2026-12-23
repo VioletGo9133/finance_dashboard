@@ -1,7 +1,7 @@
 {
   "schema_version": "1.6",
   "as_of": "2026-12-22",
-  "generated_at_utc": "2026-12-22T20:01:11.352323+00:00",
+  "generated_at_utc": "2026-12-23T02:46:26.961371+00:00",
   "universe": [
     "TSM",
     "AVGO",
@@ -49,9 +49,9 @@
     "cache_as_of": "2026-12-08"
   },
   "source_snapshot": {
-    "fingerprint": "ae50c161bcdd5eb5647c2a426781846002b235c3b013603993653e58fdd119f0",
+    "fingerprint": "28317d1b476d1817bda103811a4199050dd56a353edc89c1403bd01b115adf59",
     "as_of": "2026-12-22",
-    "price_date": "2026-12-21",
+    "price_date": "2026-12-22",
     "model_version": "v3.2-40-multihop-proxy",
     "score_definition": "Official six-factor Alpha if complete; otherwise provisional six-factor score normalized by available weights. NOT Quant investability percentile."
   },
@@ -202,7 +202,7 @@
       "close": 111.34,
       "previous_close": 110.72,
       "coverage": 0.9,
-      "monitor_score": 11.28,
+      "monitor_score": 10.25,
       "price_date": "2026-12-21",
       "as_of": "2026-12-22"
     },
@@ -409,11 +409,11 @@
     "HUBB": {
       "alpha": null,
       "provisional_alpha": null,
-      "close": 440.11,
-      "previous_close": 435.4,
+      "close": 432.31,
+      "previous_close": 440.11,
       "coverage": 0.05,
-      "monitor_score": 33.33,
-      "price_date": "2026-12-21",
+      "monitor_score": 34.36,
+      "price_date": "2026-12-22",
       "as_of": "2026-12-22"
     },
     "POWL": {
@@ -1348,6 +1348,54 @@
         "candidate_rank": 19
       },
       {
+        "ticker": "HUBB",
+        "sector": "Infrastructure",
+        "research_score": 50.0445,
+        "factor_scores": {
+          "supply_alpha": 50.0,
+          "monitor": 37.1795,
+          "growth": 27.027,
+          "value": 72.2222,
+          "size": 27.7778,
+          "risk": 100.0
+        },
+        "factor_provenance": {
+          "supply_alpha": {
+            "kind": "ESTIMATED_FACTOR_SCORE",
+            "method": "GLOBAL_MEDIAN",
+            "peer_count": 13,
+            "as_of": "2026-12-22",
+            "not_verified_fundamental": true
+          },
+          "monitor": {
+            "kind": "OBSERVED_FACTOR_SCORE",
+            "as_of": "2026-12-22"
+          },
+          "growth": {
+            "kind": "OBSERVED_FACTOR_SCORE",
+            "as_of": "2026-12-22"
+          },
+          "value": {
+            "kind": "OBSERVED_FACTOR_SCORE",
+            "as_of": "2026-12-22"
+          },
+          "size": {
+            "kind": "OBSERVED_FACTOR_SCORE",
+            "as_of": "2026-12-22"
+          },
+          "risk": {
+            "kind": "OBSERVED_FACTOR_SCORE",
+            "as_of": "2026-12-22"
+          }
+        },
+        "observed_factor_coverage": 0.7,
+        "estimated_factor_weight": 0.3,
+        "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
+        "source_rank_eligible": false,
+        "as_of": "2026-12-22",
+        "candidate_rank": 20
+      },
+      {
         "ticker": "ASML",
         "sector": "Semicap",
         "research_score": 49.2938,
@@ -1399,54 +1447,6 @@
         },
         "observed_factor_coverage": 0.3,
         "estimated_factor_weight": 0.7,
-        "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
-        "source_rank_eligible": false,
-        "as_of": "2026-12-22",
-        "candidate_rank": 20
-      },
-      {
-        "ticker": "HUBB",
-        "sector": "Infrastructure",
-        "research_score": 49.147,
-        "factor_scores": {
-          "supply_alpha": 50.0,
-          "monitor": 30.7692,
-          "growth": 27.027,
-          "value": 72.2222,
-          "size": 27.7778,
-          "risk": 100.0
-        },
-        "factor_provenance": {
-          "supply_alpha": {
-            "kind": "ESTIMATED_FACTOR_SCORE",
-            "method": "GLOBAL_MEDIAN",
-            "peer_count": 13,
-            "as_of": "2026-12-22",
-            "not_verified_fundamental": true
-          },
-          "monitor": {
-            "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-22"
-          },
-          "growth": {
-            "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-22"
-          },
-          "value": {
-            "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-22"
-          },
-          "size": {
-            "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-22"
-          },
-          "risk": {
-            "kind": "OBSERVED_FACTOR_SCORE",
-            "as_of": "2026-12-22"
-          }
-        },
-        "observed_factor_coverage": 0.7,
-        "estimated_factor_weight": 0.3,
         "estimation_warning": "Factor scores are provisional estimates, not verified SEC values",
         "source_rank_eligible": false,
         "as_of": "2026-12-22",
@@ -1707,10 +1707,10 @@
       {
         "ticker": "POWL",
         "sector": "Infrastructure",
-        "research_score": 46.8717,
+        "research_score": 46.6922,
         "factor_scores": {
           "supply_alpha": 50.0,
-          "monitor": 38.4615,
+          "monitor": 37.1795,
           "growth": 48.6486,
           "value": 55.5556,
           "size": 8.3333,
@@ -2280,10 +2280,10 @@
       {
         "ticker": "QCOM",
         "sector": "AI compute",
-        "research_score": 31.6023,
+        "research_score": 31.0894,
         "factor_scores": {
           "supply_alpha": 0.0,
-          "monitor": 34.6154,
+          "monitor": 32.0513,
           "growth": 13.5135,
           "value": 69.4444,
           "size": 72.2222,
@@ -2325,10 +2325,10 @@
       {
         "ticker": "SWKS",
         "sector": "AI compute",
-        "research_score": 30.9485,
+        "research_score": 30.4357,
         "factor_scores": {
           "supply_alpha": 8.3333,
-          "monitor": 34.6154,
+          "monitor": 32.0513,
           "growth": 8.1081,
           "value": 61.1111,
           "size": 25.0,
@@ -3625,12 +3625,12 @@
       },
       {
         "ticker": "QCOM",
-        "investability_score": 31.6,
+        "investability_score": 31.09,
         "rank_eligible": true,
         "factor_coverage": 1.0,
         "component_scores": {
           "supply_alpha": 0.0,
-          "monitor": 34.6154,
+          "monitor": 32.0513,
           "growth": 13.5135,
           "value": 69.4444,
           "size": 72.2222,
@@ -3660,12 +3660,12 @@
       },
       {
         "ticker": "SWKS",
-        "investability_score": 30.95,
+        "investability_score": 30.44,
         "rank_eligible": true,
         "factor_coverage": 1.0,
         "component_scores": {
           "supply_alpha": 8.3333,
-          "monitor": 34.6154,
+          "monitor": 32.0513,
           "growth": 8.1081,
           "value": 61.1111,
           "size": 25.0,
@@ -4074,7 +4074,7 @@
         "factor_coverage": 0.7,
         "component_scores": {
           "supply_alpha": null,
-          "monitor": 30.7692,
+          "monitor": 37.1795,
           "growth": 27.027,
           "value": 72.2222,
           "size": 27.7778,
@@ -4088,14 +4088,14 @@
           "size": 0.05,
           "risk": 0.1
         },
-        "market_cap_proxy_usd": 23253227254,
-        "price_to_sales_proxy": 3.979,
+        "market_cap_proxy_usd": 22841113981,
+        "price_to_sales_proxy": 3.908,
         "revenue_fy_usd": 5844600000.0,
         "revenue_growth_yoy": 0.03839388824731271,
         "revenue_filed": "2026-02-12",
         "revenue_fy_end": "2025-12-31",
         "shares_filed": "2026-10-28",
-        "price_date": "2026-12-21",
+        "price_date": "2026-12-22",
         "price_source": "https://query1.finance.yahoo.com/v8/finance/chart/HUBB?range=6y&interval=1d",
         "fundamental_source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000048898.json",
         "adr_caution": false,
@@ -4448,7 +4448,7 @@
         "factor_coverage": 0.7,
         "component_scores": {
           "supply_alpha": null,
-          "monitor": 38.4615,
+          "monitor": 37.1795,
           "growth": 48.6486,
           "value": 55.5556,
           "size": 8.3333,
@@ -122806,8 +122806,8 @@
         "exposure": 1.0
       }
     ],
-    "latest_vix_close": 17.0,
-    "latest_vix_date": "2026-12-21",
+    "latest_vix_close": 17.35,
+    "latest_vix_date": "2026-12-22",
     "source": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
     "source_provider": "Cboe VIX daily close",
     "fetch_error": null,
@@ -122851,7 +122851,7 @@
     "strategy_id": "LEGACY_8_NAME_SCREEN_ARCHIVED",
     "display_in_active_portfolio": false,
     "signal_as_of": "2026-12-22",
-    "signal_last_completed_price_date": "2026-12-21",
+    "signal_last_completed_price_date": "2026-12-22",
     "first_eligible_execution": "next completed US session close after signal snapshot; not a filled order",
     "rebalancing": "ARCHIVED reference only; never executable",
     "one_way_assumed_fee_bps": 10,
