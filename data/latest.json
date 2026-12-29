@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "price_date": "2026-12-28",
   "previous_price_date": "2026-12-24",
   "mode": "partial",
   "model_version": "v3.2-40-multihop-proxy",
-  "retrieved_at_utc": "2026-12-28T23:28:33.011437+00:00",
+  "retrieved_at_utc": "2026-12-29T20:56:34.402446+00:00",
   "suppliers": [
     {
       "ticker": "TSM",
@@ -362,6 +362,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.35
+        },
+        {
+          "date": "2026-12-29",
+          "alpha": 31.18,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
         }
       ],
       "factors": {
@@ -409,7 +416,7 @@
       "alpha": null,
       "provisional_alpha": 31.18,
       "previous_alpha": null,
-      "previous_provisional_alpha": 32.52,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -769,6 +776,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.6
+        },
+        {
+          "date": "2026-12-29",
+          "alpha": 58.94,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.6
         }
       ],
       "factors": {
@@ -824,7 +838,7 @@
       "alpha": null,
       "provisional_alpha": 58.94,
       "previous_alpha": null,
-      "previous_provisional_alpha": 58.94,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -1184,6 +1198,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.9
+        },
+        {
+          "date": "2026-12-29",
+          "alpha": 65.4,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.9
         }
       ],
       "factors": {
@@ -1242,7 +1263,7 @@
       "alpha": null,
       "provisional_alpha": 65.4,
       "previous_alpha": null,
-      "previous_provisional_alpha": 65.78,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -1602,6 +1623,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.35
+        },
+        {
+          "date": "2026-12-29",
+          "alpha": 36.31,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
         }
       ],
       "factors": {
@@ -1649,7 +1677,7 @@
       "alpha": null,
       "provisional_alpha": 36.31,
       "previous_alpha": null,
-      "previous_provisional_alpha": 42.04,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -2009,6 +2037,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.35
+        },
+        {
+          "date": "2026-12-29",
+          "alpha": 41.43,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
         }
       ],
       "factors": {
@@ -2056,7 +2091,7 @@
       "alpha": null,
       "provisional_alpha": 41.43,
       "previous_alpha": null,
-      "previous_provisional_alpha": 42.41,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -2416,6 +2451,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.9
+        },
+        {
+          "date": "2026-12-29",
+          "alpha": 40.51,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.9
         }
       ],
       "factors": {
@@ -2472,7 +2514,7 @@
       "alpha": null,
       "provisional_alpha": 40.51,
       "previous_alpha": null,
-      "previous_provisional_alpha": 40.51,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -2832,6 +2874,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.6
+        },
+        {
+          "date": "2026-12-29",
+          "alpha": 78.86,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.6
         }
       ],
       "factors": {
@@ -2883,7 +2932,7 @@
       "alpha": null,
       "provisional_alpha": 78.86,
       "previous_alpha": null,
-      "previous_provisional_alpha": 79.07,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -3243,6 +3292,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.6
+        },
+        {
+          "date": "2026-12-29",
+          "alpha": 77.59,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.6
         }
       ],
       "factors": {
@@ -3298,7 +3354,7 @@
       "alpha": null,
       "provisional_alpha": 77.59,
       "previous_alpha": null,
-      "previous_provisional_alpha": 78.01,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -3658,6 +3714,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.35
+        },
+        {
+          "date": "2026-12-29",
+          "alpha": 39.97,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
         }
       ],
       "factors": {
@@ -3705,7 +3768,7 @@
       "alpha": null,
       "provisional_alpha": 39.97,
       "previous_alpha": null,
-      "previous_provisional_alpha": 40.94,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -4159,6 +4222,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.9
+        },
+        {
+          "date": "2026-12-29",
+          "alpha": 67.56,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.9
         }
       ],
       "factors": {
@@ -4216,7 +4286,7 @@
       "alpha": null,
       "provisional_alpha": 67.56,
       "previous_alpha": null,
-      "previous_provisional_alpha": 67.13,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -4576,6 +4646,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.6
+        },
+        {
+          "date": "2026-12-29",
+          "alpha": 76.79,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.6
         }
       ],
       "factors": {
@@ -4631,7 +4708,7 @@
       "alpha": null,
       "provisional_alpha": 76.79,
       "previous_alpha": null,
-      "previous_provisional_alpha": 76.5,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -4991,6 +5068,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.6
+        },
+        {
+          "date": "2026-12-29",
+          "alpha": 69.64,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.6
         }
       ],
       "factors": {
@@ -5046,7 +5130,7 @@
       "alpha": null,
       "provisional_alpha": 69.64,
       "previous_alpha": null,
-      "previous_provisional_alpha": 69.64,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -5406,6 +5490,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.9
+        },
+        {
+          "date": "2026-12-29",
+          "alpha": 43.89,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.9
         }
       ],
       "factors": {
@@ -5461,7 +5552,7 @@
       "alpha": null,
       "provisional_alpha": 43.89,
       "previous_alpha": null,
-      "previous_provisional_alpha": 44.46,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -5821,6 +5912,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.6
+        },
+        {
+          "date": "2026-12-29",
+          "alpha": 27.9,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.6
         }
       ],
       "factors": {
@@ -5872,7 +5970,7 @@
       "alpha": null,
       "provisional_alpha": 27.9,
       "previous_alpha": null,
-      "previous_provisional_alpha": 29.4,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -6232,6 +6330,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.9
+        },
+        {
+          "date": "2026-12-29",
+          "alpha": 31.81,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.9
         }
       ],
       "factors": {
@@ -6287,7 +6392,7 @@
       "alpha": null,
       "provisional_alpha": 31.81,
       "previous_alpha": null,
-      "previous_provisional_alpha": 32.67,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -6647,6 +6752,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.35
+        },
+        {
+          "date": "2026-12-29",
+          "alpha": 30.57,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
         }
       ],
       "factors": {
@@ -6698,7 +6810,7 @@
       "alpha": null,
       "provisional_alpha": 30.57,
       "previous_alpha": null,
-      "previous_provisional_alpha": 19.97,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -7246,6 +7358,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.35
+        },
+        {
+          "date": "2026-12-29",
+          "alpha": 12.05,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
         }
       ],
       "factors": {
@@ -7295,7 +7414,7 @@
       "alpha": null,
       "provisional_alpha": 12.05,
       "previous_alpha": null,
-      "previous_provisional_alpha": 12.66,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -7655,6 +7774,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.35
+        },
+        {
+          "date": "2026-12-29",
+          "alpha": 13.15,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
         }
       ],
       "factors": {
@@ -7704,7 +7830,7 @@
       "alpha": null,
       "provisional_alpha": 13.15,
       "previous_alpha": null,
-      "previous_provisional_alpha": 13.03,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -8064,6 +8190,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.35
+        },
+        {
+          "date": "2026-12-29",
+          "alpha": 15.35,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
         }
       ],
       "factors": {
@@ -8113,7 +8246,7 @@
       "alpha": null,
       "provisional_alpha": 15.35,
       "previous_alpha": null,
-      "previous_provisional_alpha": 15.59,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -8473,6 +8606,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.35
+        },
+        {
+          "date": "2026-12-29",
+          "alpha": 19.01,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
         }
       ],
       "factors": {
@@ -8522,7 +8662,7 @@
       "alpha": null,
       "provisional_alpha": 19.01,
       "previous_alpha": null,
-      "previous_provisional_alpha": 17.79,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -8882,6 +9022,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.35
+        },
+        {
+          "date": "2026-12-29",
+          "alpha": 13.88,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
         }
       ],
       "factors": {
@@ -8931,7 +9078,7 @@
       "alpha": null,
       "provisional_alpha": 13.88,
       "previous_alpha": null,
-      "previous_provisional_alpha": 13.39,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -9808,6 +9955,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.6
+        },
+        {
+          "date": "2026-12-29",
+          "alpha": 76.23,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.6
         }
       ],
       "factors": {
@@ -9863,7 +10017,7 @@
       "alpha": null,
       "provisional_alpha": 76.23,
       "previous_alpha": null,
-      "previous_provisional_alpha": 74.88,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -10223,6 +10377,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.6
+        },
+        {
+          "date": "2026-12-29",
+          "alpha": 79.09,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.6
         }
       ],
       "factors": {
@@ -10274,7 +10435,7 @@
       "alpha": null,
       "provisional_alpha": 79.09,
       "previous_alpha": null,
-      "previous_provisional_alpha": 79.09,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     }
@@ -10582,6 +10743,14 @@
       "title": "MSFT 8-K",
       "form": "8-K",
       "source": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm",
+      "status": "UNVERIFIED filing candidate; excluded from scores"
+    },
+    {
+      "ticker": "GOOGL",
+      "date": "2026-12-29",
+      "title": "GOOGL 8-K",
+      "form": "8-K",
+      "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
       "status": "UNVERIFIED filing candidate; excluded from scores"
     },
     {
@@ -11004,8 +11173,8 @@
       "quantities": "unknown_without_primary_source"
     },
     "classification_counts": {
-      "power": 3,
       "energy": 1,
+      "power": 3,
       "storage": 2
     },
     "unverified_is_unknown": true
@@ -11313,7 +11482,7 @@
   },
   "network": {
     "graph_version": "3.2-dated-multisector-graph",
-    "as_of": "2026-12-28",
+    "as_of": "2026-12-29",
     "verified_edges": [
       {
         "supplier": "FN",
@@ -13218,5 +13387,5 @@
       "method": "disclosed_customer_revenue_share_change_pp"
     }
   ],
-  "quant_source_fingerprint": "ab944f9328010f3c82e99993a109e87feb2317ed3505c4e4f5d5a4fe06b0c0d1"
+  "quant_source_fingerprint": "254c88e51ae5b7542c710990a673d327da04666b5267ba45297fa97572b57eaa"
 }
