@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "price_date": "2026-12-30",
   "previous_price_date": "2026-12-29",
   "mode": "partial",
   "model_version": "v3.2-40-multihop-proxy",
-  "retrieved_at_utc": "2026-12-31T02:57:16.769282+00:00",
+  "retrieved_at_utc": "2026-12-31T20:39:05.756826+00:00",
   "suppliers": [
     {
       "ticker": "TSM",
@@ -376,6 +376,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.35
+        },
+        {
+          "date": "2026-12-31",
+          "alpha": 33.62,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
         }
       ],
       "factors": {
@@ -423,7 +430,7 @@
       "alpha": null,
       "provisional_alpha": 33.62,
       "previous_alpha": null,
-      "previous_provisional_alpha": 31.42,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -797,6 +804,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.6
+        },
+        {
+          "date": "2026-12-31",
+          "alpha": 56.67,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.6
         }
       ],
       "factors": {
@@ -852,7 +866,7 @@
       "alpha": null,
       "provisional_alpha": 56.67,
       "previous_alpha": null,
-      "previous_provisional_alpha": 55.53,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -1226,6 +1240,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.9
+        },
+        {
+          "date": "2026-12-31",
+          "alpha": 67.3,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.9
         }
       ],
       "factors": {
@@ -1284,7 +1305,7 @@
       "alpha": null,
       "provisional_alpha": 67.3,
       "previous_alpha": null,
-      "previous_provisional_alpha": 66.54,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -1658,6 +1679,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.35
+        },
+        {
+          "date": "2026-12-31",
+          "alpha": 35.08,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
         }
       ],
       "factors": {
@@ -1705,7 +1733,7 @@
       "alpha": null,
       "provisional_alpha": 35.08,
       "previous_alpha": null,
-      "previous_provisional_alpha": 35.81,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -2079,6 +2107,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.35
+        },
+        {
+          "date": "2026-12-31",
+          "alpha": 42.41,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
         }
       ],
       "factors": {
@@ -2126,7 +2161,7 @@
       "alpha": null,
       "provisional_alpha": 42.41,
       "previous_alpha": null,
-      "previous_provisional_alpha": 42.04,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -2500,6 +2535,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.9
+        },
+        {
+          "date": "2026-12-31",
+          "alpha": 36.49,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.9
         }
       ],
       "factors": {
@@ -2556,7 +2598,7 @@
       "alpha": null,
       "provisional_alpha": 36.49,
       "previous_alpha": null,
-      "previous_provisional_alpha": 39.95,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -2930,6 +2972,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.6
+        },
+        {
+          "date": "2026-12-31",
+          "alpha": 77.79,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.6
         }
       ],
       "factors": {
@@ -2981,7 +3030,7 @@
       "alpha": null,
       "provisional_alpha": 77.79,
       "previous_alpha": null,
-      "previous_provisional_alpha": 78.86,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -3355,6 +3404,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.6
+        },
+        {
+          "date": "2026-12-31",
+          "alpha": 73.54,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.6
         }
       ],
       "factors": {
@@ -3410,7 +3466,7 @@
       "alpha": null,
       "provisional_alpha": 73.54,
       "previous_alpha": null,
-      "previous_provisional_alpha": 76.73,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -3784,6 +3840,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.35
+        },
+        {
+          "date": "2026-12-31",
+          "alpha": 36.91,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
         }
       ],
       "factors": {
@@ -3831,7 +3894,7 @@
       "alpha": null,
       "provisional_alpha": 36.91,
       "previous_alpha": null,
-      "previous_provisional_alpha": 36.18,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -4299,6 +4362,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.9
+        },
+        {
+          "date": "2026-12-31",
+          "alpha": 65.86,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.9
         }
       ],
       "factors": {
@@ -4356,7 +4426,7 @@
       "alpha": null,
       "provisional_alpha": 65.86,
       "previous_alpha": null,
-      "previous_provisional_alpha": 66.0,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -4730,6 +4800,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.6
+        },
+        {
+          "date": "2026-12-31",
+          "alpha": 80.27,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.6
         }
       ],
       "factors": {
@@ -4785,7 +4862,7 @@
       "alpha": null,
       "provisional_alpha": 80.27,
       "previous_alpha": null,
-      "previous_provisional_alpha": 79.78,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -5159,6 +5236,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.6
+        },
+        {
+          "date": "2026-12-31",
+          "alpha": 67.09,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.6
         }
       ],
       "factors": {
@@ -5214,7 +5298,7 @@
       "alpha": null,
       "provisional_alpha": 67.09,
       "previous_alpha": null,
-      "previous_provisional_alpha": 66.45,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -5588,6 +5672,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.9
+        },
+        {
+          "date": "2026-12-31",
+          "alpha": 47.3,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.9
         }
       ],
       "factors": {
@@ -5643,7 +5734,7 @@
       "alpha": null,
       "provisional_alpha": 47.3,
       "previous_alpha": null,
-      "previous_provisional_alpha": 46.11,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -6017,6 +6108,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.6
+        },
+        {
+          "date": "2026-12-31",
+          "alpha": 35.37,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.6
         }
       ],
       "factors": {
@@ -6068,7 +6166,7 @@
       "alpha": null,
       "provisional_alpha": 35.37,
       "previous_alpha": null,
-      "previous_provisional_alpha": 32.53,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -6442,6 +6540,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.9
+        },
+        {
+          "date": "2026-12-31",
+          "alpha": 35.37,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.9
         }
       ],
       "factors": {
@@ -6497,7 +6602,7 @@
       "alpha": null,
       "provisional_alpha": 35.37,
       "previous_alpha": null,
-      "previous_provisional_alpha": 33.76,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -6871,6 +6976,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.35
+        },
+        {
+          "date": "2026-12-31",
+          "alpha": 20.34,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
         }
       ],
       "factors": {
@@ -6922,7 +7034,7 @@
       "alpha": null,
       "provisional_alpha": 20.34,
       "previous_alpha": null,
-      "previous_provisional_alpha": 19.97,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -7484,6 +7596,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.35
+        },
+        {
+          "date": "2026-12-31",
+          "alpha": 12.66,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
         }
       ],
       "factors": {
@@ -7533,7 +7652,7 @@
       "alpha": null,
       "provisional_alpha": 12.66,
       "previous_alpha": null,
-      "previous_provisional_alpha": 13.76,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -7907,6 +8026,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.35
+        },
+        {
+          "date": "2026-12-31",
+          "alpha": 13.03,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
         }
       ],
       "factors": {
@@ -7956,7 +8082,7 @@
       "alpha": null,
       "provisional_alpha": 13.03,
       "previous_alpha": null,
-      "previous_provisional_alpha": 14.49,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -8330,6 +8456,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.35
+        },
+        {
+          "date": "2026-12-31",
+          "alpha": 16.69,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
         }
       ],
       "factors": {
@@ -8379,7 +8512,7 @@
       "alpha": null,
       "provisional_alpha": 16.69,
       "previous_alpha": null,
-      "previous_provisional_alpha": 16.32,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -8753,6 +8886,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.35
+        },
+        {
+          "date": "2026-12-31",
+          "alpha": 24.38,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
         }
       ],
       "factors": {
@@ -8802,7 +8942,7 @@
       "alpha": null,
       "provisional_alpha": 24.38,
       "previous_alpha": null,
-      "previous_provisional_alpha": 21.82,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -9176,6 +9316,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.35
+        },
+        {
+          "date": "2026-12-31",
+          "alpha": 13.39,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.35
         }
       ],
       "factors": {
@@ -9225,7 +9372,7 @@
       "alpha": null,
       "provisional_alpha": 13.39,
       "previous_alpha": null,
-      "previous_provisional_alpha": 12.66,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -10116,6 +10263,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.6
+        },
+        {
+          "date": "2026-12-31",
+          "alpha": 77.36,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.6
         }
       ],
       "factors": {
@@ -10171,7 +10325,7 @@
       "alpha": null,
       "provisional_alpha": 77.36,
       "previous_alpha": null,
-      "previous_provisional_alpha": 76.66,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     },
@@ -10545,6 +10699,13 @@
           "mode": "provisional",
           "model_version": "v3.2-40-multihop-proxy",
           "coverage": 0.6
+        },
+        {
+          "date": "2026-12-31",
+          "alpha": 79.09,
+          "mode": "provisional",
+          "model_version": "v3.2-40-multihop-proxy",
+          "coverage": 0.6
         }
       ],
       "factors": {
@@ -10596,7 +10757,7 @@
       "alpha": null,
       "provisional_alpha": 79.09,
       "previous_alpha": null,
-      "previous_provisional_alpha": 78.87,
+      "previous_provisional_alpha": null,
       "confidence": "研究探索",
       "explanation": "已核实客户关系；行情来自 Yahoo chart。六因子数据不完整，仅提供带覆盖率的探索性评分。"
     }
@@ -10965,6 +11126,84 @@
   ],
   "policy_candidates": [
     {
+      "date": "2026-12-31",
+      "title": "Granting of Requests for Early Termination of the Waiting Period Under the Premerger Notification Rules",
+      "source": "https://www.federalregister.gov/documents/2026/12/31/2026-26653/granting-of-requests-for-early-termination-of-the-waiting-period-under-the-premerger-notification",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Certain Semiconductor Devices, Products Containing Same, and Components Thereof II; Notice of Institution of Investigation",
+      "source": "https://www.federalregister.gov/documents/2026/12/31/2026-26608/certain-semiconductor-devices-products-containing-same-and-components-thereof-ii-notice-of",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Change in Control",
+      "source": "https://www.federalregister.gov/documents/2026/12/31/2026-26649/change-in-control",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Agency Information Collection Activities; Proposed eCollection eComments Requested; Extension Without Change of a Previously Approved Collection; Title-Application for Permit To Export Controlled Substances, Application for Permit To Export Controlled Substances for Subsequent Reexport; DEA Form 161, 161R, 161R-EEA",
+      "source": "https://www.federalregister.gov/documents/2026/12/31/2026-26639/agency-information-collection-activities-proposed-ecollection-ecomments-requested-extension-without",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Agency Information Collection Activities; Proposed eCollection eComments Requested; Extension of a Previously Approved Collection; Title-Regulated Transactions in Tableting/Encapsulating Machines",
+      "source": "https://www.federalregister.gov/documents/2026/12/31/2026-26637/agency-information-collection-activities-proposed-ecollection-ecomments-requested-extension-of-a",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Agency Information Collection Activities; Proposed eCollection eComments Requested; Extension Without Change of a Previously Approved Collection: Import/Export Declaration for List I and List II Chemicals DEA Forms 486, 486A",
+      "source": "https://www.federalregister.gov/documents/2026/12/31/2026-26636/agency-information-collection-activities-proposed-ecollection-ecomments-requested-extension-without",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Agency Information Collection Activities; Proposed eCollection eComments Requested; Extension Without Change of a Previously Approved Collection: Application for Permit To Import Controlled Substances for Domestic and/or Scientific Purposes Pursuant to 21 U.S.C 952 DEA Form 357",
+      "source": "https://www.federalregister.gov/documents/2026/12/31/2026-26635/agency-information-collection-activities-proposed-ecollection-ecomments-requested-extension-without",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Agency Information Collection Activities; Proposed eCollection eComments Requested; Extension Without Change of a Previously Approved Collection: Controlled Substances Import/Export Declaration DEA Form 236",
+      "source": "https://www.federalregister.gov/documents/2026/12/31/2026-26634/agency-information-collection-activities-proposed-ecollection-ecomments-requested-extension-without",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Agency Information Collection Activities; Extension of Collection; Comment Request; Procedures for the Export of Noncomplying Products",
+      "source": "https://www.federalregister.gov/documents/2026/12/31/2026-26631/agency-information-collection-activities-extension-of-collection-comment-request-procedures-for-the",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Patient-Level Data for Drugs and Biological Products Submissions Containing Real-World Data and Real-World Evidence; Request for Information; Extension of Comment Period",
+      "source": "https://www.federalregister.gov/documents/2026/12/31/2026-26620/patient-level-data-for-drugs-and-biological-products-submissions-containing-real-world-data-and",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Agency Forms Submitted for OMB Review, Request for Comments",
+      "source": "https://www.federalregister.gov/documents/2026/12/31/2026-26619/agency-forms-submitted-for-omb-review-request-for-comments",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Self-Regulatory Organizations; NYSE Arca, Inc.; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 7.10-E (Clearly Erroneous Executions)",
+      "source": "https://www.federalregister.gov/documents/2026/12/31/2026-26593/self-regulatory-organizations-nyse-arca-inc-notice-of-filing-and-immediate-effectiveness-of-proposed",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Agency Information Collection Activities: Submission to OMB for Review and Approval; Public Comment Request; Voluntary Partner Surveys on HRSA Customer Service, OMB No. 0906-0084-Revision",
+      "source": "https://www.federalregister.gov/documents/2026/12/31/2026-26588/agency-information-collection-activities-submission-to-omb-for-review-and-approval-public-comment",
+      "status": "UNREVIEWED policy candidate; excluded from factor scores"
+    },
+    {
       "date": "2026-12-30",
       "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Multiple Internal Revenue Service Information Collection Requests",
       "source": "https://www.federalregister.gov/documents/2026/12/30/2026-26582/agency-information-collection-activities-submission-for-omb-review-comment-request-multiple-internal",
@@ -11037,81 +11276,15 @@
       "status": "UNREVIEWED policy candidate; excluded from factor scores"
     },
     {
-      "date": "2026-12-30",
-      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application by Refugee for Waiver of Inadmissibility Grounds",
-      "source": "https://www.federalregister.gov/documents/2026/12/30/2026-26531/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Interagency Record of Request A, G, or NATO Dependent Employment Authorization or Change/Adjustment To/From A, G, or NATO Status",
-      "source": "https://www.federalregister.gov/documents/2026/12/30/2026-26528/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Petition for Amerasian, Widow(er), or Special Immigrant",
-      "source": "https://www.federalregister.gov/documents/2026/12/30/2026-26526/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Notice of Appeal or Motion",
-      "source": "https://www.federalregister.gov/documents/2026/12/30/2026-26525/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
       "date": "2026-12-29",
       "title": "Revising Central Nonprofit Agencies' Requirements To Charge Fees and Clarifying the Permissibility of Subcontracting Within the AbilityOne Program",
       "source": "https://www.federalregister.gov/documents/2026/12/29/2026-26472/revising-central-nonprofit-agencies-requirements-to-charge-fees-and-clarifying-the-permissibility-of",
       "status": "UNREVIEWED policy candidate; excluded from factor scores"
     },
     {
-      "date": "2026-12-29",
-      "title": "Amendments and Nonconformance Penalties for Model Year 2027 and Later Heavy-Duty Highway Engines and Amendments to Inducement Provisions for SCR-Equipped Diesel Engines",
-      "source": "https://www.federalregister.gov/documents/2026/12/29/2026-26458/amendments-and-nonconformance-penalties-for-model-year-2027-and-later-heavy-duty-highway-engines-and",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Notice of OFAC Sanctions Actions",
-      "source": "https://www.federalregister.gov/documents/2026/12/29/2026-26457/notice-of-ofac-sanctions-actions",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Securing the United States Bulk-Power System",
-      "source": "https://www.federalregister.gov/documents/2026/12/29/2026-26453/securing-the-united-states-bulk-power-system",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Notice of Request for Extension of Approval of an Information Collection; Inspection for and Surveillance of Premises for New World Screwworm",
-      "source": "https://www.federalregister.gov/documents/2026/12/29/2026-26375/notice-of-request-for-extension-of-approval-of-an-information-collection-inspection-for-and",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Hazardous Materials: Harmonization With International Standards",
-      "source": "https://www.federalregister.gov/documents/2026/12/28/2026-26340/hazardous-materials-harmonization-with-international-standards",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-28",
-      "title": "Additional Controlled Negative Pressure REDON Fit Testing Protocol: Respiratory Protection Standard",
-      "source": "https://www.federalregister.gov/documents/2026/12/28/2026-26294/additional-controlled-negative-pressure-redon-fit-testing-protocol-respiratory-protection-standard",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
       "date": "2026-12-23",
       "title": "Procedures for Chemical Risk Evaluation Under the Toxic Substances Control Act (TSCA)",
       "source": "https://www.federalregister.gov/documents/2026/12/23/2026-26197/procedures-for-chemical-risk-evaluation-under-the-toxic-substances-control-act-tsca",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to the Venture Global CP2 LNG Expansion Project on Monkey Island in Cameron Parish, Louisiana",
-      "source": "https://www.federalregister.gov/documents/2026/12/23/2026-26222/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-the",
       "status": "UNREVIEWED policy candidate; excluded from factor scores"
     },
     {
@@ -11130,18 +11303,6 @@
       "date": "2026-12-18",
       "title": "Self-Regulatory Organizations; Cboe EDGX Exchange, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the Short Term Option Series Program",
       "source": "https://www.federalregister.gov/documents/2026/12/18/2026-25767/self-regulatory-organizations-cboe-edgx-exchange-inc-notice-of-filing-and-immediate-effectiveness-of",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Self-Regulatory Organizations; Cboe BZX Exchange, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the Short Term Option Series Program",
-      "source": "https://www.federalregister.gov/documents/2026/12/18/2026-25766/self-regulatory-organizations-cboe-bzx-exchange-inc-notice-of-filing-and-immediate-effectiveness-of",
-      "status": "UNREVIEWED policy candidate; excluded from factor scores"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Self-Regulatory Organizations; The Nasdaq Stock Market LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Equity 7, Section 118(a) and Section 118(j) To Conform the List of Dates Excluded From the Calculation of Consolidated Volume",
-      "source": "https://www.federalregister.gov/documents/2026/12/16/2026-25546/self-regulatory-organizations-the-nasdaq-stock-market-llc-notice-of-filing-and-immediate",
       "status": "UNREVIEWED policy candidate; excluded from factor scores"
     }
   ],
@@ -11334,9 +11495,9 @@
       "quantities": "unknown_without_primary_source"
     },
     "classification_counts": {
-      "energy": 1,
+      "power": 3,
       "storage": 2,
-      "power": 3
+      "energy": 1
     },
     "unverified_is_unknown": true
   },
@@ -11643,7 +11804,7 @@
   },
   "network": {
     "graph_version": "3.2-dated-multisector-graph",
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "verified_edges": [
       {
         "supplier": "FN",
@@ -13548,5 +13709,5 @@
       "method": "disclosed_customer_revenue_share_change_pp"
     }
   ],
-  "quant_source_fingerprint": "e211e2f483059998930666b26da956d05097a29a025c5bf9c55749c19796b65e"
+  "quant_source_fingerprint": "d0c60b7e7a5435674542d08f3695b4cd61baea3a8f933ba689ad8a11b801d5c6"
 }
